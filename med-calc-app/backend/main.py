@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 from math import isfinite
 from typing import Annotated, Literal
 
@@ -8,8 +9,10 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationInfo, field_validat
 
 from egfr import (KDIGO_RISK_MATRIX, albuminuria_category, combined_2021, creatinine_2021,
                   creatinine_to_mg_dl, cystatin_2012, gfr_category, kdigo_risk_level)
+from metadata import CalculationTrace, CalculatorMetadata, Conversion, get_metadata
 
-app = FastAPI(title='MED-CALC', version='0.1.0')
+METADATA = get_metadata()
+app = FastAPI(title='MED-CALC', version=METADATA.application.version)
 
 Biomarker = Annotated[float, Field(gt=0, allow_inf_nan=False)]
 
@@ -81,6 +84,7 @@ class KdigoAssessment(BaseModel):
 
 
 class EgfrResult(Estimate):
+    trace: CalculationTrace
     unit: Literal['mL/min/1.73 m²'] = 'mL/min/1.73 m²'
     comparisons: dict[Literal['creatinine', 'cystatin'], Estimate] = Field(default_factory=dict)
     warnings: list[InputWarning] = Field(default_factory=list)
@@ -162,6 +166,11 @@ async def invalid_input(_request: Request, error: RequestValidationError) -> JSO
     })
 
 
+@app.get('/api/metadata', response_model=CalculatorMetadata)
+def calculator_metadata() -> CalculatorMetadata:
+    return METADATA
+
+
 @app.post('/api/egfr', response_model=EgfrResult)
 def calculate_egfr(data: EgfrInput) -> EgfrResult:
     age, female = data.age, data.sex == 'F'
@@ -171,19 +180,38 @@ def calculate_egfr(data: EgfrInput) -> EgfrResult:
     comparisons = {}
     try:
         if creatinine is not None and cystatin is not None:
-            primary = estimate(combined_2021(age, female, creatinine, cystatin), 'CKD-EPI 2021 eGFRcr-cys')
+            primary = estimate(combined_2021(age, female, creatinine, cystatin), METADATA.equations['combined'].name)
             comparisons = {
-                'creatinine': estimate(creatinine_2021(age, female, creatinine), 'CKD-EPI 2021 eGFRcr'),
-                'cystatin': estimate(cystatin_2012(age, female, cystatin), 'CKD-EPI 2012 eGFRcys'),
+                'creatinine': estimate(creatinine_2021(age, female, creatinine), METADATA.equations['creatinine'].name),
+                'cystatin': estimate(cystatin_2012(age, female, cystatin), METADATA.equations['cystatin'].name),
             }
         elif creatinine is not None:
-            primary = estimate(creatinine_2021(age, female, creatinine), 'CKD-EPI 2021 eGFRcr')
+            primary = estimate(creatinine_2021(age, female, creatinine), METADATA.equations['creatinine'].name)
         else:
-            primary = estimate(cystatin_2012(age, female, cystatin), 'CKD-EPI 2012 eGFRcys')
+            primary = estimate(cystatin_2012(age, female, cystatin), METADATA.equations['cystatin'].name)
     except (OverflowError, ZeroDivisionError) as error:
         raise HTTPException(status_code=422, detail='Revisa la magnitud y las unidades de los datos.') from error
 
     discrepancy = compare_estimates(comparisons['creatinine'], comparisons['cystatin']) if comparisons else None
+    inputs = data.model_dump(exclude_none=True)
+    units = {'age': 'años', 'creatinine_umol_l': 'µmol/L', 'creatinine_mg_dl': 'mg/dL',
+             'cystatin_mg_l': 'mg/L', 'acr_mg_g': 'mg/g'}
+    normalized = {key: value for key, value in inputs.items() if key != 'creatinine_umol_l'}
+    conversions = []
+    if data.creatinine_umol_l is not None:
+        normalized['creatinine_mg_dl'] = creatinine
+        conversions.append(Conversion(field='creatinine', input_value=data.creatinine_umol_l,
+                                      input_unit='µmol/L', output_value=creatinine,
+                                      output_unit='mg/dL', divisor=88.4))
+    trace = CalculationTrace(
+        calculated_at_utc=datetime.now(timezone.utc).isoformat(),
+        calculator_id=METADATA.calculator_id, application=METADATA.application, sheet=METADATA.sheet,
+        inputs=inputs, input_units={key: units[key] for key in inputs if key in units},
+        normalized_inputs=normalized, normalized_units={key: units[key] for key in normalized if key in units},
+        conversions=conversions, equation=METADATA.equations[data.method],
+        comparison_equations={key: METADATA.equations[key] for key in comparisons},
+    )
     return EgfrResult(**primary.model_dump(), comparisons=comparisons,
+                      trace=trace,
                       warnings=input_warnings(data, creatinine), discrepancy=discrepancy,
                       kdigo=assess_kdigo(primary.category, data.acr_mg_g) if data.acr_mg_g is not None else None)

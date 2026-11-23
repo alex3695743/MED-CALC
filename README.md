@@ -81,3 +81,31 @@ python -m tests
 ```
 
 Las pruebas están reunidas en `backend/tests/test_suite.py`. Al finalizar, se muestra el resultado en la terminal y se genera el informe `backend/tests/reports/latest-report.json`.
+
+## Identificación y trazabilidad
+
+La calculadora se identifica como **N1-eGFR-CKD-EPI**. La versión de la aplicación es **0.2.0**.
+La ficha actual es la **1.2.0**, revisada el **23/11/2026**. Incluye casos de prueba, límites, reglas de discrepancia, criterios de aceptación y reproducción. La verificación de software superada se distingue de las cuestiones pendientes de revisión clínica.
+
+Los metadatos compartidos están en [`med-calc-app/calculator-metadata.json`](med-calc-app/calculator-metadata.json).
+Incluyen identificador, versión y huella SHA-256 de la ficha, ecuaciones y referencias:
+
+- CKD-EPI 2021 sin raza, creatinina y combinada: Inker et al., DOI [10.1056/NEJMoa2102953](https://doi.org/10.1056/NEJMoa2102953).
+- CKD-EPI cistatina C 2012: Inker et al., DOI [10.1056/NEJMoa1114248](https://doi.org/10.1056/NEJMoa1114248).
+- Referencia operativa: [ecuaciones para adultos del NIDDK](https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults).
+- Categorías G/A y matriz: [KDIGO 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+
+En **Ficha de la calculadora → Información y referencias** se consultan estos datos, las versiones del frontend y del backend y el registro de cambios.
+`GET /api/metadata` devuelve la información general del backend. `POST /api/egfr` añade `trace` a la respuesta, con fecha UTC, entradas numéricas aceptadas, unidades originales, valores normalizados, conversiones y ecuaciones principal y de comparación. El resultado, la categoría y la valoración de albuminuria permanecen en la misma respuesta.
+**Detalles del cálculo**, bajo el resultado, muestra esa información para poder reconstruirlo. No se almacena un historial de consultas.
+
+Las revisiones incluyen el commit de Git, si está disponible, y si hay cambios locales en los archivos del componente.
+Un commit con cambios locales no identifica por sí solo el código ejecutado: se añade una huella SHA-256 del contenido de los archivos del componente, ordenados por ruta relativa, con saltos de línea LF. Cada ruta y contenido se separan con un byte nulo.
+La huella del backend cubre `calculator-metadata.json`, `main.py`, `egfr.py`, `metadata.py` y `requirements.txt`.
+La del frontend cubre el mismo JSON, `src/`, `index.html`, `vite.config.js`, `package.json` y `pnpm-lock.yaml`.
+Estas huellas identifican archivos de código y configuración; no incluyen datos introducidos por el usuario ni certifican el entorno completo de ejecución.
+
+El backend fija los metadatos al arrancar y el frontend al iniciar Vite o compilar. **Reinicia ambos servicios tras cambiar código o metadatos**; para una publicación vuelve a generar el frontend.
+Sin Git se muestran commit y estado como no disponibles, manteniendo la huella de archivos.
+Al revisar la ficha, actualiza su versión, fecha de registro y SHA-256 en el JSON. Al publicar una versión de la app, actualiza `app_version`, la versión de `frontend/package.json` y el registro de cambios.
+Consulta el [registro de cambios](med-calc-app/CHANGELOG.md).

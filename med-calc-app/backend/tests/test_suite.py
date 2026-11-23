@@ -4,6 +4,7 @@ import hashlib
 import json
 import sys
 import unittest
+from unittest.mock import patch
 from decimal import Decimal
 from math import inf, nextafter
 from pathlib import Path
@@ -11,6 +12,7 @@ from pathlib import Path
 from httpx import ASGITransport, AsyncClient
 
 import egfr
+from metadata import code_revision
 from main import Estimate, app, compare_estimates
 from tests.reference import calculate, category
 
@@ -66,6 +68,15 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(response.status_code, 200, response.text)
                 result = response.json()
                 self.assertIsNone(result['kdigo'])
+                trace = result['trace']
+                self.assertEqual(trace['calculator_id'], 'N1-eGFR-CKD-EPI')
+                self.assertEqual(trace['inputs'], payload)
+                self.assertEqual(trace['normalized_inputs'], payload)
+                self.assertEqual(trace['conversions'], [])
+                self.assertEqual(trace['equation']['name'], result['equation'])
+                self.assertEqual(trace['equation']['version'], '2012' if case['method'] == 'cystatin' else '2021')
+                self.assertEqual(trace['output_unit'], result['unit'])
+                self.assertEqual(set(trace['comparison_equations']), {'creatinine', 'cystatin'} if case['method'] == 'combined' else set())
                 expected = float(case['expected_value'])
                 self.assertLessEqual(abs(result['value'] - expected), tolerance(expected))
                 self.assertEqual(result['category'], case['expected_category'])
@@ -80,6 +91,17 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
                     si_response = await self.client.post(EGFR_URL, json=si_payload)
                     self.assertEqual(si_response.status_code, 200, si_response.text)
                     si_result = si_response.json()
+                    si_trace = si_result['trace']
+                    self.assertEqual(si_trace['inputs'], si_payload)
+                    self.assertEqual(si_trace['input_units']['creatinine_umol_l'], 'µmol/L')
+                    self.assertNotIn('creatinine_umol_l', si_trace['normalized_inputs'])
+                    self.assertAlmostEqual(si_trace['normalized_inputs']['creatinine_mg_dl'], float(case['creatinine_mg_dl']), places=12)
+                    self.assertEqual(si_trace['normalized_units']['creatinine_mg_dl'], 'mg/dL')
+                    self.assertEqual(si_trace['conversions'], [{
+                        'field': 'creatinine', 'input_value': si_value, 'input_unit': 'µmol/L',
+                        'output_value': si_trace['normalized_inputs']['creatinine_mg_dl'],
+                        'output_unit': 'mg/dL', 'divisor': 88.4,
+                    }])
                     self.assertLessEqual(abs(si_result['value'] - expected), tolerance(expected))
                     self.assertEqual(si_result['category'], result['category'])
                     self.assertEqual(si_result['equation'], result['equation'])
@@ -183,6 +205,48 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
                     else:
                         self.assertEqual(result['kdigo']['albuminuria_category'], expected)
                         self.assertEqual(result['kdigo']['gfr_category'], result['category'])
+
+        # La misma instantánea de versión identifica los metadatos y las respuestas del proceso.
+        response = await self.client.get('/api/metadata')
+        self.assertEqual(response.status_code, 200, response.text)
+        metadata = response.json()
+        self.assertEqual(metadata['calculator_id'], 'N1-eGFR-CKD-EPI')
+        package = json.loads((ROOT.parent / 'frontend/package.json').read_text(encoding='utf-8'))
+        self.assertEqual(metadata['application']['version'], package['version'])
+        self.assertRegex(metadata['application']['revision']['source_sha256'], r'^[0-9a-f]{64}$')
+        self.assertEqual(set(metadata['equations']), {'creatinine', 'cystatin', 'combined'})
+        self.assertTrue(metadata['changelog'])
+        reference_ids = {item['id'] for item in metadata['references']}
+        for equation in metadata['equations'].values():
+            self.assertTrue(set(equation['reference_ids']) <= reference_ids)
+        sheet = ROOT.parent.parent / metadata['sheet']['source_file']
+        self.assertEqual(hashlib.sha256(sheet.read_bytes()).hexdigest(), metadata['sheet']['sha256'])
+        for method, fields in [
+            ('creatinine', {'creatinine_umol_l': 106.08}),
+            ('cystatin', {'cystatin_mg_l': 0.9}),
+            ('combined', {'creatinine_mg_dl': 1.2, 'cystatin_mg_l': 0.9}),
+        ]:
+            with self.subTest(trace_replay=method):
+                payload = {'age': 62, 'sex': 'F', 'method': method, **fields, 'acr_mg_g': 80}
+                result = (await self.client.post(EGFR_URL, json=payload)).json()
+                trace = result['trace']
+                self.assertEqual(trace['inputs'], payload)
+                self.assertEqual(trace['application'], metadata['application'])
+                self.assertEqual(trace['sheet'], metadata['sheet'])
+                self.assertTrue(trace['calculated_at_utc'].endswith('+00:00'))
+                self.assertEqual(trace['normalized_inputs']['acr_mg_g'], 80)
+                self.assertEqual(trace['input_units']['acr_mg_g'], 'mg/g')
+                for inputs in [trace['inputs'], trace['normalized_inputs']]:
+                    replay = (await self.client.post(EGFR_URL, json=inputs)).json()
+                    self.assertEqual(replay['value'], result['value'])
+                    self.assertEqual(replay['category'], result['category'])
+                    self.assertEqual(replay['kdigo'], result['kdigo'])
+        # Git es opcional; sin él se conserva la huella real, sin inventar un commit.
+        with patch('metadata.subprocess.check_output', side_effect=FileNotFoundError):
+            revision = code_revision()
+        self.assertIsNone(revision.git_commit)
+        self.assertIsNone(revision.git_dirty)
+        self.assertEqual(revision.source_sha256, metadata['application']['revision']['source_sha256'])
 
     async def test_invalid_json_types_and_numeric_extremes(self):
         valid = {'age': 62, 'sex': 'F', 'method': 'creatinine', 'creatinine_mg_dl': 1.2}

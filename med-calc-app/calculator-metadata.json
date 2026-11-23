@@ -1,0 +1,79 @@
+{
+  "calculator_id": "N1-eGFR-CKD-EPI",
+  "app_version": "0.2.0",
+  "sheet": {
+    "version": "1.2.0",
+    "registered_on": "2026-11-23",
+    "source_file": "Información Adicional/Ficha tecnica eGFR CKD EPI.docx",
+    "sha256": "9e25ea95c60a2534a66f85882e212c3f9e26bab06a596eb2b309e191a027ec7c",
+    "note": "Revisión documental con casos de prueba, límites, discrepancia y criterios de aceptación. La verificación de software no implica aprobación clínica; las decisiones pendientes se detallan en la ficha."
+  },
+  "equations": {
+    "creatinine": {
+      "id": "CKD-EPI-2021-eGFRcr",
+      "name": "CKD-EPI 2021 eGFRcr",
+      "version": "2021",
+      "description": "CKD-EPI 2021 sin raza · Creatinina",
+      "reference_ids": [
+        "INKER-2021",
+        "NIDDK-ADULTS"
+      ]
+    },
+    "cystatin": {
+      "id": "CKD-EPI-2012-eGFRcys",
+      "name": "CKD-EPI 2012 eGFRcys",
+      "version": "2012",
+      "description": "CKD-EPI cistatina C 2012 sin término de raza",
+      "reference_ids": [
+        "INKER-2012",
+        "NIDDK-ADULTS"
+      ]
+    },
+    "combined": {
+      "id": "CKD-EPI-2021-eGFRcr-cys",
+      "name": "CKD-EPI 2021 eGFRcr-cys",
+      "version": "2021",
+      "description": "CKD-EPI 2021 sin raza · Creatinina y cistatina C",
+      "reference_ids": [
+        "INKER-2021",
+        "NIDDK-ADULTS"
+      ]
+    }
+  },
+  "references": [
+    {
+      "id": "INKER-2021",
+      "label": "Inker et al. (2021) · Ecuaciones de creatinina y combinada",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34554658/",
+      "doi": "10.1056/NEJMoa2102953"
+    },
+    {
+      "id": "INKER-2012",
+      "label": "Inker et al. (2012) · Ecuación de cistatina C",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22762315/",
+      "doi": "10.1056/NEJMoa1114248"
+    },
+    {
+      "id": "NIDDK-ADULTS",
+      "label": "NIDDK · Ecuaciones para adultos y conversión de unidades",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "KDIGO-2024",
+      "label": "KDIGO 2024 · Categorías G y A y matriz de riesgo",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "0.2.0",
+      "date": "2026-11-23",
+      "changes": [
+        "Identificación de la calculadora, registro de la ficha y referencias con DOI.",
+        "Versiones y huellas del código del backend y del frontend, con indicación de cambios locales.",
+        "Detalles de cada cálculo: entradas, unidades, conversiones, ecuaciones y versión utilizada.",
+        "Ficha 1.2.0: requisitos verificables, casos identificados y criterios de aceptación; versión documental y huella actualizadas."
+      ]
+    }
+  ]
+}

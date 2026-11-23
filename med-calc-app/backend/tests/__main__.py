@@ -64,8 +64,9 @@ def main():
     counts = Counter(row['kind'] for row in observations)
     raw = [row for row in observations if row['kind'] == 'raw']
     hashes = {}
-    for path in [ROOT / 'egfr.py', ROOT / 'main.py', TESTS / 'requirements.lock', *sorted(TESTS.glob('*.py'))]:
+    for path in [ROOT / 'egfr.py', ROOT / 'main.py', ROOT / 'metadata.py', TESTS / 'requirements.lock', *sorted(TESTS.glob('*.py'))]:
         hashes[path.relative_to(ROOT).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+    hashes['../calculator-metadata.json'] = hashlib.sha256((ROOT.parent / 'calculator-metadata.json').read_bytes()).hexdigest()
 
     status = 'FAILED'
     if result.wasSuccessful():

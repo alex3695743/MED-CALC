@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Icon from '../components/Icon.jsx'
 import KdigoAssessment from '../components/KdigoAssessment.jsx'
+import { CalculationDetails, CalculatorInformation } from '../components/CalculatorMetadata.jsx'
 import { egfrFormat } from '../utils/egfrDisplay.js'
 
 const methods = [
@@ -377,6 +378,7 @@ export function ResultPanel({ method, pending, error, panelRef, result }) {
         ) : (
           <p className="mt-4 text-xs leading-relaxed text-slate-200">Añade el CAC en el apartado de albuminuria para completar la valoración G×A. Sin ese dato no se asigna categoría de albuminuria.</p>
         ))}
+        {hasResult && <CalculationDetails result={result} />}
       </div>
       <div ref={panelRef} tabIndex={-1} className="flex scroll-mt-4 items-start gap-2.5 border-t border-white/15 bg-[#0d2a40] px-5 py-4 text-sm text-slate-200 outline-offset-[-4px] focus-visible:outline-[#9ee6de] sm:px-6">
         <Icon name="info" className="mt-0.5 size-4 shrink-0 text-[#9ee6de]" />
@@ -391,13 +393,14 @@ export function ResultPanel({ method, pending, error, panelRef, result }) {
   )
 }
 
-function AboutCalculator() {
+function AboutCalculator({ metadata, metadataError, onMetadataRetry }) {
   return (
     <section id="ficha" aria-labelledby="about-title" className="mt-8 scroll-mt-4 rounded-2xl border border-line bg-white p-5 shadow-card sm:p-7">
       <h2 id="about-title" className="flex items-center gap-2.5 text-xl font-bold tracking-tight text-navy">
         <Icon name="book" className="size-5 text-teal" /> Ficha de la calculadora
       </h2>
       <div className="mt-3 divide-y divide-line">
+        <CalculatorInformation metadata={metadata} error={metadataError} onRetry={onMetadataRetry} />
         <details className="group">
           <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-2 py-3 text-sm font-bold text-navy">
             Población y alcance <Icon name="chevron" className="size-4 shrink-0 text-teal group-open:rotate-180" />
@@ -455,10 +458,29 @@ function AboutCalculator() {
 export default function EgfrPage() {
   const [method, setMethod] = useState(methods[0])
   const [calculation, setCalculation] = useState({})
+  const [metadataState, setMetadataState] = useState({})
+  const [metadataAttempt, setMetadataAttempt] = useState(0)
   const requestRef = useRef(null)
   const panelRef = useRef(null)
 
   useEffect(() => () => requestRef.current?.abort(), [])
+
+  useEffect(() => {
+    const request = new AbortController()
+    setMetadataState({})
+    async function loadMetadata() {
+      try {
+        const response = await fetch('/api/metadata', { signal: request.signal })
+        if (!response.ok) throw new Error('Metadatos no disponibles')
+        const metadata = await response.json()
+        if (!request.signal.aborted) setMetadataState({ metadata })
+      } catch {
+        if (!request.signal.aborted) setMetadataState({ error: true })
+      }
+    }
+    loadMetadata()
+    return () => request.abort()
+  }, [metadataAttempt])
 
   function clearResult() {
     requestRef.current?.abort()
@@ -551,7 +573,8 @@ export default function EgfrPage() {
           <ResultPanel method={method} panelRef={panelRef} {...calculation} />
         </div>
 
-        <AboutCalculator />
+        <AboutCalculator metadata={metadataState.metadata} metadataError={metadataState.error}
+          onMetadataRetry={() => setMetadataAttempt((attempt) => attempt + 1)} />
       </main>
 
       <footer className="border-t border-line bg-white">

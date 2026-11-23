@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-17T15:53:31.591340+00:00",
+  "generated_at_utc": "2026-11-23T11:25:09.501528+00:00",
   "status": "PASSED",
-  "strict_mode": false,
+  "strict_mode": true,
   "exit_code": 0,
   "python": "3.12.14",
   "platform": "Windows-11-10.0.26200-SP0",
@@ -15,7 +15,7 @@
     "raw": 126
   },
   "events_by_status": {
-    "passed": 490
+    "passed": 493
   },
   "maximum_raw_absolute_error": 2.8421709430404007e-13,
   "events": [
@@ -1060,6 +1060,21 @@
     },
     {
       "id": "test_frozen_cases_through_api (tests.test_suite.EgfrTests.test_frozen_cases_through_api) (method='combined', acr=1e+308)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_frozen_cases_through_api (tests.test_suite.EgfrTests.test_frozen_cases_through_api) (trace_replay='creatinine')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_frozen_cases_through_api (tests.test_suite.EgfrTests.test_frozen_cases_through_api) (trace_replay='cystatin')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_frozen_cases_through_api (tests.test_suite.EgfrTests.test_frozen_cases_through_api) (trace_replay='combined')",
       "status": "passed",
       "detail": ""
     },
@@ -6751,16 +6766,18 @@
     }
   ],
   "tested_files_sha256": {
-    "egfr.py": "4efc7c5993241672d6b2c13bce8d46f47ea81288e0db2c0a893839acc9ed2698",
-    "main.py": "b9fc07c9f4b041009abedfc60e93f83d0cb56c8c5615f579a145a52584a12ada",
+    "egfr.py": "a47a2482e9545998bf535c6788c8ca624e5c2e8ba7e02854dad62e151a1fcef6",
+    "main.py": "f943871a55f556cd9988460d84892d535c3b8b8189d39bb8bf7d9502093106c9",
+    "metadata.py": "82f41e71564db41f1fe030088201eba8fb3678fd16d2d44e77a650fd5a235b12",
     "tests/requirements.lock": "c2b4bd4f1dbbc9eec4a63a0d957ca0d291fed90cd687225547473c2d504e6ba6",
     "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "tests/__main__.py": "68f7826a471e11d76fd916881a8b6fe04f34dc605b8c168f04bd76e4cfaf3acd",
+    "tests/__main__.py": "f0616c5918090b7ddf1582409ef863fc7ff06fc92407e039694dd0365d02e58a",
     "tests/generate_reference.py": "14c184b1dd9b1cb1dce958cb7f52e3bcd4e8576c7f3022584f36f3d7719a3b5c",
     "tests/reference.py": "7557430f0d991b1bede26cc704d50d322f15af182456d5e9ba7d05fda2407008",
-    "tests/test_suite.py": "7b620f727fe704b0ab25ce10e7bd0827c74150b843896a57d933c6aa01d43698"
+    "tests/test_suite.py": "efc50dc382c2cfa1eff554c84eef3336b8a0e1898c4ee82d375d270e2af1e687",
+    "../calculator-metadata.json": "b101331f6038be15c5787a321f8c2772f9661d2ed6c290a1ccfe4e1bc969fcdb"
   },
-  "evidence_manifest_sha256": "169dbcae1b122c7d7d2eae2103515050035466040e84233de3e39cc7cd2d48ad",
+  "evidence_manifest_sha256": "9196a166f145facaa98f4cd2f0c0ffb172310673d4e96a686cf5b078a2081859",
   "pending_criteria": [
     {
       "id": "CYS-AGE-COEFFICIENT",
