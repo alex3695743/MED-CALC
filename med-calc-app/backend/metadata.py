@@ -1,12 +1,13 @@
 """Identificación del módulo y de los archivos cargados al iniciar el backend."""
 
+import ast
 import hashlib
 import json
 import subprocess
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, computed_field
 
 APP_ROOT = Path(__file__).resolve().parent.parent
 
@@ -30,12 +31,63 @@ class SheetVersion(BaseModel):
     note: str
 
 
+class EquationVariable(BaseModel):
+    symbol: str
+    description: str
+    unit: str
+
+
+class EquationCoefficient(BaseModel):
+    symbol: str
+    description: str
+    unit: str = 'adimensional'
+    values: dict[str, float]
+
+
+def expression_to_latex(expression: str) -> str:
+    # Solo representamos álgebra permitida; nunca ejecutamos la expresión de metadatos.
+    symbols = {'Scr': r'\mathrm{Scr}', 'Scys': r'\mathrm{Scys}', 'age': r'\mathrm{edad}',
+               'kappa': r'\kappa', 'alpha': r'\alpha', 'sex_factor': r'F_s'}
+
+    def render(node):
+        if isinstance(node, ast.Constant) and type(node.value) in (int, float):
+            return ast.get_source_segment(expression, node)
+        if isinstance(node, ast.Name) and node.id in symbols:
+            return symbols[node.id]
+        if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+            return '-' + render(node.operand)
+        if isinstance(node, ast.BinOp):
+            left, right = render(node.left), render(node.right)
+            if isinstance(node.op, ast.Mult):
+                return left + r' \times ' + right
+            if isinstance(node.op, ast.Div):
+                return r'\frac{' + left + '}{' + right + '}'
+            if isinstance(node.op, ast.Pow):
+                return '{' + left + '}^{' + right + '}'
+        if (isinstance(node, ast.Call) and isinstance(node.func, ast.Name)
+                and node.func.id in ('min', 'max') and len(node.args) == 2 and not node.keywords):
+            return '\\' + node.func.id + r'\left(' + ', '.join(render(arg) for arg in node.args) + r'\right)'
+        raise ValueError('La expresión contiene una operación no admitida para su representación.')
+
+    return r'\mathrm{eGFR} = ' + render(ast.parse(expression, mode='eval').body)
+
+
 class EquationMetadata(BaseModel):
     id: str
     name: str
     version: str
     description: str
     reference_ids: list[str]
+    expression: str
+    variables: list[EquationVariable]
+    coefficients: list[EquationCoefficient]
+    output_unit: str = 'mL/min/1.73 m²'
+    notes: list[str]
+
+    @computed_field
+    @property
+    def expression_latex(self) -> str:
+        return expression_to_latex(self.expression)
 
 
 class Reference(BaseModel):
@@ -70,7 +122,7 @@ class Conversion(BaseModel):
 
 
 class CalculationTrace(BaseModel):
-    schema_version: str = '1.0.0'
+    schema_version: str = '1.1.0'
     calculated_at_utc: str
     calculator_id: str
     application: ApplicationVersion

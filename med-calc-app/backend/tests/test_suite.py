@@ -1,5 +1,6 @@
 """Batería única de verificación del cálculo y la API eGFR."""
 
+import ast
 import hashlib
 import json
 import sys
@@ -12,7 +13,7 @@ from pathlib import Path
 from httpx import ASGITransport, AsyncClient
 
 import egfr
-from metadata import code_revision
+from metadata import code_revision, get_metadata
 from main import Estimate, app, compare_estimates
 from tests.reference import calculate, category
 
@@ -48,6 +49,33 @@ def actual_value(case):
 def tolerance(expected):
     policy = SOURCES['acceptance']
     return policy['raw_absolute_tolerance'] + policy['raw_relative_tolerance'] * abs(expected)
+
+
+def metadata_expression_value(equation, case):
+    """Contraste numérico de la expresión documental, sin eval ni ejecución de código."""
+    values = {'age': case['age']}
+    for field, symbol in [('creatinine_mg_dl', 'Scr'), ('cystatin_mg_l', 'Scys')]:
+        if case[field] is not None:
+            values[symbol] = float(case[field])
+    values.update({item.symbol: item.values[case['sex']] for item in equation.coefficients})
+
+    def value(node):
+        if isinstance(node, ast.Constant) and type(node.value) in (int, float):
+            return node.value
+        if isinstance(node, ast.Name):
+            return values[node.id]
+        if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+            return -value(node.operand)
+        if isinstance(node, ast.BinOp):
+            a, b = value(node.left), value(node.right)
+            if isinstance(node.op, ast.Mult): return a * b
+            if isinstance(node.op, ast.Div): return a / b
+            if isinstance(node.op, ast.Pow): return a ** b
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and not node.keywords:
+            return {'min': min, 'max': max}[node.func.id](*(value(arg) for arg in node.args))
+        raise ValueError('Operación no admitida en la expresión de prueba.')
+
+    return value(ast.parse(equation.expression, mode='eval').body)
 
 
 class EgfrTests(unittest.IsolatedAsyncioTestCase):
@@ -219,6 +247,15 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
         reference_ids = {item['id'] for item in metadata['references']}
         for equation in metadata['equations'].values():
             self.assertTrue(set(equation['reference_ids']) <= reference_ids)
+            self.assertTrue(equation['expression_latex'].startswith(r'\mathrm{eGFR} = '))
+            self.assertEqual(equation['output_unit'], 'mL/min/1.73 m²')
+            self.assertTrue(equation['notes'])
+        for method, expected in {
+            'creatinine': {'age': 'años', 'Scr': 'mg/dL'},
+            'cystatin': {'age': 'años', 'Scys': 'mg/L'},
+            'combined': {'age': 'años', 'Scr': 'mg/dL', 'Scys': 'mg/L'},
+        }.items():
+            self.assertEqual({item['symbol']: item['unit'] for item in metadata['equations'][method]['variables']}, expected)
         sheet = ROOT.parent.parent / metadata['sheet']['source_file']
         self.assertEqual(hashlib.sha256(sheet.read_bytes()).hexdigest(), metadata['sheet']['sha256'])
         for method, fields in [
@@ -233,6 +270,9 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(trace['inputs'], payload)
                 self.assertEqual(trace['application'], metadata['application'])
                 self.assertEqual(trace['sheet'], metadata['sheet'])
+                self.assertEqual(trace['equation'], metadata['equations'][method])
+                for name, equation in trace['comparison_equations'].items():
+                    self.assertEqual(equation, metadata['equations'][name])
                 self.assertTrue(trace['calculated_at_utc'].endswith('+00:00'))
                 self.assertEqual(trace['normalized_inputs']['acr_mg_g'], 80)
                 self.assertEqual(trace['input_units']['acr_mg_g'], 'mg/g')
@@ -342,6 +382,10 @@ class EgfrTests(unittest.IsolatedAsyncioTestCase):
             with self.subTest(case=case['id']):
                 self.assertLessEqual(abs(actual - expected), allowed, f'{case}: obtenido={actual}')
                 self.assertEqual(egfr.gfr_category(actual), case['expected_category'])
+                equation = get_metadata().equations[case['method']]
+                documented = metadata_expression_value(equation, case)
+                self.assertLessEqual(abs(documented - expected), allowed, f'Expresión documental de {case["id"]}')
+                self.assertEqual(egfr.gfr_category(documented), case['expected_category'])
 
     def test_nkf_observed_outputs(self):
         observed = json.loads((TESTS / 'evidence/nkf-observed.json').read_text(encoding='utf-8'))

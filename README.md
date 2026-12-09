@@ -7,7 +7,7 @@ Por el momento, posee la calculadora eGFR y sus derivados tests.
 
 Antes de empezar, instala:
 
-- [Node.js](https://nodejs.org/) 20.19 o superior.
+- [Node.js](https://nodejs.org/) 22.12 o superior (incluye el requisito de las dependencias de KaTeX).
 - [Python](https://www.python.org/downloads/) 3.11 o superior, con `pip`.
 
 El proyecto usa `pnpm` para el frontend. Corepack se incluye con Node.js y permite usarlo sin instalarlo de forma global.
@@ -84,7 +84,7 @@ Las pruebas están reunidas en `backend/tests/test_suite.py`. Al finalizar, se m
 
 ## Identificación y trazabilidad
 
-La calculadora se identifica como **N1-eGFR-CKD-EPI**. La versión de la aplicación es **0.2.0**.
+La calculadora se identifica como **N1-eGFR-CKD-EPI**. La versión de la aplicación es **0.3.0**.
 La ficha actual es la **1.2.0**, revisada el **23/11/2026**. Incluye casos de prueba, límites, reglas de discrepancia, criterios de aceptación y reproducción. La verificación de software superada se distingue de las cuestiones pendientes de revisión clínica.
 
 Los metadatos compartidos están en [`med-calc-app/calculator-metadata.json`](med-calc-app/calculator-metadata.json).
@@ -98,6 +98,11 @@ Incluyen identificador, versión y huella SHA-256 de la ficha, ecuaciones y refe
 En **Ficha de la calculadora → Información y referencias** se consultan estos datos, las versiones del frontend y del backend y el registro de cambios.
 `GET /api/metadata` devuelve la información general del backend. `POST /api/egfr` añade `trace` a la respuesta, con fecha UTC, entradas numéricas aceptadas, unidades originales, valores normalizados, conversiones y ecuaciones principal y de comparación. El resultado, la categoría y la valoración de albuminuria permanecen en la misma respuesta.
 **Detalles del cálculo**, bajo el resultado, muestra esa información para poder reconstruirlo. No se almacena un historial de consultas.
+
+Cada ecuación incluye `expression` (expresión algebraica), `variables` (símbolos, definición y unidades), `coefficients` (valores F/M y unidades), `output_unit` y `notes`. El backend genera `expression_latex` desde el árbol de la misma expresión, sin ejecutarla. Se devuelve tanto en `/api/metadata` como en la ecuación principal y las comparaciones de `trace` (esquema 1.1.0).
+**Ver ecuación**, cerrado por defecto bajo el resultado, sigue el método seleccionado y permite consultar la fórmula antes de calcular. KaTeX se carga al abrirlo; las fórmulas, variables y coeficientes proceden del backend. La ejecución numérica sigue en `egfr.py`.
+La batería existente contrasta las expresiones documentales con los 126 casos fijados, para ambos sexos, y verifica sus unidades y su presencia en la API.
+La ficha se encuentra en [`Ficha tecnica eGFR CKD EPI.docx`](<Ficha tecnica eGFR CKD EPI.docx>); su ruta y huella están sincronizadas con los metadatos.
 
 Las revisiones incluyen el commit de Git, si está disponible, y si hay cambios locales en los archivos del componente.
 Un commit con cambios locales no identifica por sí solo el código ejecutado: se añade una huella SHA-256 del contenido de los archivos del componente, ordenados por ruta relativa, con saltos de línea LF. Cada ruta y contenido se separan con un byte nulo.

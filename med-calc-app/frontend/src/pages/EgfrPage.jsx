@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Icon from '../components/Icon.jsx'
 import KdigoAssessment from '../components/KdigoAssessment.jsx'
+import EquationDetails from '../components/EquationDetails.jsx'
 import { CalculationDetails, CalculatorInformation } from '../components/CalculatorMetadata.jsx'
 import { egfrFormat } from '../utils/egfrDisplay.js'
 
@@ -301,7 +302,7 @@ function CategoryScale({ category, hasResult }) {
   )
 }
 
-export function ResultPanel({ method, pending, error, panelRef, result }) {
+export function ResultPanel({ method, pending, error, panelRef, result, equation }) {
   const combined = method.id === 'combined'
   const hasResult = Number.isFinite(result?.value) && result.value >= 0
   const category = hasResult ? categories.find(({ code }) => code === result.category) : undefined
@@ -329,6 +330,7 @@ export function ResultPanel({ method, pending, error, panelRef, result }) {
           </div>
           {combined && <p className="mt-3 text-xs font-medium text-[#b4e7e3]">Estimación preferente cuando se dispone de ambos marcadores.</p>}
         </div>
+        <EquationDetails key={equation?.id} equation={equation} />
         {combined && (
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
             {methods.slice(0, 2).map((option) => {
@@ -570,7 +572,8 @@ export default function EgfrPage() {
         <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]">
           <CalculatorForm method={method} pending={calculation.pending} onMethodChange={changeMethod}
             onClear={clearResult} onCalculate={calculate} />
-          <ResultPanel method={method} panelRef={panelRef} {...calculation} />
+          <ResultPanel method={method} panelRef={panelRef} {...calculation}
+            equation={calculation.result?.trace?.equation ?? metadataState.metadata?.equations?.[method.id]} />
         </div>
 
         <AboutCalculator metadata={metadataState.metadata} metadataError={metadataState.error}

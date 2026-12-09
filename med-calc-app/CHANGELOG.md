@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.0 — 25/11/2026
+
+- Añadidas las expresiones algebraicas de las tres ecuaciones a los metadatos y a la traza del cálculo, con variables, unidades, coeficientes por sexo y unidad del resultado.
+- Generada la representación LaTeX desde una sola expresión registrada por ecuación, sin ejecutar expresiones en producción.
+- Añadido Ver ecuación, cerrado por defecto y asociado al método seleccionado, con representación matemática mediante KaTeX.
+- Contrastadas las expresiones documentales con los 126 casos de referencia en la batería existente; las funciones de cálculo conservan su implementación.
+- Actualizado el esquema de la traza a 1.1.0. Sincronizadas la ruta y la huella de la ficha tras su traslado a la raíz del repositorio, conservando su versión documental 1.2.0.
+
 ## Ficha 1.2.0 — 23/11/2026
 
 - Completados los apartados de regresión, criterios de aceptación y reproducción de la ficha técnica.

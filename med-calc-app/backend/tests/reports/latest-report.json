@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-23T11:25:09.501528+00:00",
+  "generated_at_utc": "2026-11-25T16:54:02.071133+00:00",
   "status": "PASSED",
   "strict_mode": true,
   "exit_code": 0,
@@ -6768,14 +6768,14 @@
   "tested_files_sha256": {
     "egfr.py": "a47a2482e9545998bf535c6788c8ca624e5c2e8ba7e02854dad62e151a1fcef6",
     "main.py": "f943871a55f556cd9988460d84892d535c3b8b8189d39bb8bf7d9502093106c9",
-    "metadata.py": "82f41e71564db41f1fe030088201eba8fb3678fd16d2d44e77a650fd5a235b12",
+    "metadata.py": "d72b5bd405ad3763dfc501a2e5bbe8bcf0f17cb00a91fdee0a3c6318d37443dd",
     "tests/requirements.lock": "c2b4bd4f1dbbc9eec4a63a0d957ca0d291fed90cd687225547473c2d504e6ba6",
     "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tests/__main__.py": "f0616c5918090b7ddf1582409ef863fc7ff06fc92407e039694dd0365d02e58a",
     "tests/generate_reference.py": "14c184b1dd9b1cb1dce958cb7f52e3bcd4e8576c7f3022584f36f3d7719a3b5c",
     "tests/reference.py": "7557430f0d991b1bede26cc704d50d322f15af182456d5e9ba7d05fda2407008",
-    "tests/test_suite.py": "efc50dc382c2cfa1eff554c84eef3336b8a0e1898c4ee82d375d270e2af1e687",
-    "../calculator-metadata.json": "b101331f6038be15c5787a321f8c2772f9661d2ed6c290a1ccfe4e1bc969fcdb"
+    "tests/test_suite.py": "b03a4a53e4945ec1bd78a1b530498b1a1a24fbafc98a92b2add0d086fd7f9505",
+    "../calculator-metadata.json": "72f8c4b20fcc17230a84d23a51c5d187ea26a6b17fa76b324a6e20ef75b4a18b"
   },
   "evidence_manifest_sha256": "9196a166f145facaa98f4cd2f0c0ffb172310673d4e96a686cf5b078a2081859",
   "pending_criteria": [

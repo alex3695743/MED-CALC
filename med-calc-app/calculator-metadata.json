@@ -1,11 +1,11 @@
 {
   "calculator_id": "N1-eGFR-CKD-EPI",
-  "app_version": "0.2.0",
+  "app_version": "0.3.0",
   "sheet": {
     "version": "1.2.0",
     "registered_on": "2026-11-23",
-    "source_file": "Información Adicional/Ficha tecnica eGFR CKD EPI.docx",
-    "sha256": "9e25ea95c60a2534a66f85882e212c3f9e26bab06a596eb2b309e191a027ec7c",
+    "source_file": "Ficha tecnica eGFR CKD EPI.docx",
+    "sha256": "980b20a49f1b3415d6961568bebfbf5d14bbcacdd16b5007f33d92fb68b31674",
     "note": "Revisión documental con casos de prueba, límites, discrepancia y criterios de aceptación. La verificación de software no implica aprobación clínica; las decisiones pendientes se detallan en la ficha."
   },
   "equations": {
@@ -17,6 +17,53 @@
       "reference_ids": [
         "INKER-2021",
         "NIDDK-ADULTS"
+      ],
+      "expression": "142 * min(Scr / kappa, 1) ** alpha * max(Scr / kappa, 1) ** -1.200 * 0.9938 ** age * sex_factor",
+      "variables": [
+        {
+          "symbol": "age",
+          "description": "Edad en años cumplidos",
+          "unit": "años"
+        },
+        {
+          "symbol": "Scr",
+          "description": "Creatinina sérica estandarizada",
+          "unit": "mg/dL"
+        }
+      ],
+      "coefficients": [
+        {
+          "symbol": "kappa",
+          "description": "Divisor de creatinina (κ)",
+          "unit": "mg/dL",
+          "values": {
+            "F": 0.7,
+            "M": 0.9
+          }
+        },
+        {
+          "symbol": "alpha",
+          "description": "Exponente de creatinina (α)",
+          "unit": "adimensional",
+          "values": {
+            "F": -0.241,
+            "M": -0.302
+          }
+        },
+        {
+          "symbol": "sex_factor",
+          "description": "Factor por sexo (Fₛ)",
+          "unit": "adimensional",
+          "values": {
+            "F": 1.012,
+            "M": 1
+          }
+        }
+      ],
+      "output_unit": "mL/min/1.73 m²",
+      "notes": [
+        "min(x, 1) selecciona el menor valor y max(x, 1) el mayor. F y M son los códigos de sexo utilizados por la ecuación publicada.",
+        "La creatinina introducida en µmol/L se divide entre 88,4 antes de aplicar esta expresión en mg/dL."
       ]
     },
     "cystatin": {
@@ -27,6 +74,35 @@
       "reference_ids": [
         "INKER-2012",
         "NIDDK-ADULTS"
+      ],
+      "expression": "133 * min(Scys / 0.8, 1) ** -0.499 * max(Scys / 0.8, 1) ** -1.328 * 0.996 ** age * sex_factor",
+      "variables": [
+        {
+          "symbol": "age",
+          "description": "Edad en años cumplidos",
+          "unit": "años"
+        },
+        {
+          "symbol": "Scys",
+          "description": "Cistatina C sérica estandarizada",
+          "unit": "mg/L"
+        }
+      ],
+      "coefficients": [
+        {
+          "symbol": "sex_factor",
+          "description": "Factor por sexo (Fₛ)",
+          "unit": "adimensional",
+          "values": {
+            "F": 0.932,
+            "M": 1
+          }
+        }
+      ],
+      "output_unit": "mL/min/1.73 m²",
+      "notes": [
+        "min(x, 1) selecciona el menor valor y max(x, 1) el mayor. F y M son los códigos de sexo utilizados por la ecuación publicada.",
+        "El divisor 0,8 de Scys corresponde a 0,8 mg/L; el cociente es adimensional."
       ]
     },
     "combined": {
@@ -37,6 +113,59 @@
       "reference_ids": [
         "INKER-2021",
         "NIDDK-ADULTS"
+      ],
+      "expression": "135 * min(Scr / kappa, 1) ** alpha * max(Scr / kappa, 1) ** -0.544 * min(Scys / 0.8, 1) ** -0.323 * max(Scys / 0.8, 1) ** -0.778 * 0.9961 ** age * sex_factor",
+      "variables": [
+        {
+          "symbol": "age",
+          "description": "Edad en años cumplidos",
+          "unit": "años"
+        },
+        {
+          "symbol": "Scr",
+          "description": "Creatinina sérica estandarizada",
+          "unit": "mg/dL"
+        },
+        {
+          "symbol": "Scys",
+          "description": "Cistatina C sérica estandarizada",
+          "unit": "mg/L"
+        }
+      ],
+      "coefficients": [
+        {
+          "symbol": "kappa",
+          "description": "Divisor de creatinina (κ)",
+          "unit": "mg/dL",
+          "values": {
+            "F": 0.7,
+            "M": 0.9
+          }
+        },
+        {
+          "symbol": "alpha",
+          "description": "Exponente de creatinina (α)",
+          "unit": "adimensional",
+          "values": {
+            "F": -0.219,
+            "M": -0.144
+          }
+        },
+        {
+          "symbol": "sex_factor",
+          "description": "Factor por sexo (Fₛ)",
+          "unit": "adimensional",
+          "values": {
+            "F": 0.963,
+            "M": 1
+          }
+        }
+      ],
+      "output_unit": "mL/min/1.73 m²",
+      "notes": [
+        "min(x, 1) selecciona el menor valor y max(x, 1) el mayor. F y M son los códigos de sexo utilizados por la ecuación publicada.",
+        "La creatinina introducida en µmol/L se divide entre 88,4 antes de aplicar esta expresión en mg/dL.",
+        "El divisor 0,8 de Scys corresponde a 0,8 mg/L; el cociente es adimensional."
       ]
     }
   },
@@ -65,6 +194,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "0.3.0",
+      "date": "2026-11-25",
+      "changes": [
+        "Expresiones algebraicas de las tres ecuaciones en los metadatos y en la traza, con variables, unidades y coeficientes por sexo.",
+        "Desplegable Ver ecuación asociado al método seleccionado y representación matemática generada desde la expresión registrada.",
+        "Comprobación de las expresiones de metadatos contra los 126 casos de referencia existentes."
+      ]
+    },
     {
       "version": "0.2.0",
       "date": "2026-11-23",
