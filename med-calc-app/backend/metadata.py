@@ -141,6 +141,8 @@ class CalculationTrace(BaseModel):
 def code_revision() -> CodeRevision:
     # Huella reproducible de los archivos del backend, sin rutas absolutas ni datos de consultas.
     names = ['calculator-metadata.json', 'backend/metadata.py', 'backend/main.py',
+             'backend/calculation.py', 'backend/calculation_input.py',
+             'backend/android_bridge.py', 'backend/stage_android.py',
              'backend/egfr.py', 'backend/requirements.txt']
     digest = hashlib.sha256()
     for name in sorted(names):

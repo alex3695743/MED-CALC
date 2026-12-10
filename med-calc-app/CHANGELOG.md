@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## Sin publicar — 10/12/2026
+
+- Separada la comunicación con la API de la pantalla eGFR mediante un cliente HTTP y operaciones de cálculo y metadatos.
+- Añadida `VITE_API_BASE_URL`, con `/api` por defecto y ejemplo de configuración para un servidor externo.
+- Conservados los errores de validación por campo y la cancelación de consultas; añadido un límite de espera de 15 segundos.
+- Añadidas pruebas del cliente con el ejecutor integrado de Node.js. El motor Python y las ecuaciones mantienen su implementación.
+- Extraída la gestión del cálculo a `useEgfrCalculation`: estado, cancelación, errores por campo y foco del panel. Una consulta reemplazada o cancelada no puede modificar la pantalla.
+- Añadidas 11 pruebas en navegador con React y StrictMode, ejecutables mediante `pnpm test:hooks`, sin nuevas dependencias.
+
 ## 0.3.0 — 25/11/2026
 
 - Añadidas las expresiones algebraicas de las tres ecuaciones a los metadatos y a la traza del cálculo, con variables, unidades, coeficientes por sexo y unidad del resultado.

@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.alex3695743.medcalc",
+  "appName": "MED-CALC",
+  "webDir": "dist",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https"
+  }
+}

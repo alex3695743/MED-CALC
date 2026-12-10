@@ -6,14 +6,19 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "test:hooks": "vite --open /tests/useEgfrCalculation.html",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@capacitor/android": "8.6.1",
+    "@capacitor/core": "8.6.1",
     "katex": "^0.19.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.6.1",
     "@tailwindcss/vite": "^4.1.0",
     "@vitejs/plugin-react": "^5.1.0",
     "tailwindcss": "^4.1.0",

@@ -4,6 +4,8 @@ import KdigoAssessment from '../components/KdigoAssessment.jsx'
 import EquationDetails from '../components/EquationDetails.jsx'
 import { CalculationDetails, CalculatorInformation } from '../components/CalculatorMetadata.jsx'
 import { egfrFormat } from '../utils/egfrDisplay.js'
+import { getCalculatorMetadata } from '../api/egfr.js'
+import { useEgfrCalculation } from '../hooks/useEgfrCalculation.js'
 
 const methods = [
   { id: 'creatinine', label: 'Creatinina', equation: 'CKD-EPI 2021', markers: ['creatinine'] },
@@ -459,22 +461,16 @@ function AboutCalculator({ metadata, metadataError, onMetadataRetry }) {
 
 export default function EgfrPage() {
   const [method, setMethod] = useState(methods[0])
-  const [calculation, setCalculation] = useState({})
+  const { calculation, calculate: requestCalculation, clearResult, panelRef } = useEgfrCalculation()
   const [metadataState, setMetadataState] = useState({})
   const [metadataAttempt, setMetadataAttempt] = useState(0)
-  const requestRef = useRef(null)
-  const panelRef = useRef(null)
-
-  useEffect(() => () => requestRef.current?.abort(), [])
 
   useEffect(() => {
     const request = new AbortController()
     setMetadataState({})
     async function loadMetadata() {
       try {
-        const response = await fetch('/api/metadata', { signal: request.signal })
-        if (!response.ok) throw new Error('Metadatos no disponibles')
-        const metadata = await response.json()
+        const metadata = await getCalculatorMetadata({ signal: request.signal })
         if (!request.signal.aborted) setMetadataState({ metadata })
       } catch {
         if (!request.signal.aborted) setMetadataState({ error: true })
@@ -484,22 +480,12 @@ export default function EgfrPage() {
     return () => request.abort()
   }, [metadataAttempt])
 
-  function clearResult() {
-    requestRef.current?.abort()
-    setCalculation({})
-  }
-
   function changeMethod(option) {
     setMethod(option)
     clearResult()
   }
 
-  async function calculate(values, setFieldErrors) {
-    requestRef.current?.abort()
-    const request = new AbortController()
-    requestRef.current = request
-    setCalculation({ pending: true })
-
+  function calculate(values, setFieldErrors) {
     const body = { age: Number(values.age), sex: values.sex, method: method.id }
     if (method.markers.includes('creatinine')) {
       const field = values.creatinineUnit === 'µmol/L' ? 'creatinine_umol_l' : 'creatinine_mg_dl'
@@ -508,35 +494,7 @@ export default function EgfrPage() {
     if (method.markers.includes('cystatin')) body.cystatin_mg_l = parseBiomarker(values.cystatin)
     if (values.acr.trim() !== '') body.acr_mg_g = parseBiomarker(values.acr)
 
-    try {
-      const response = await fetch('/api/egfr', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(body),
-        signal: request.signal,
-      })
-      if (response.status === 422) {
-        const failure = await response.json()
-        if (!request.signal.aborted) {
-          const fieldNames = { age: 'age', sex: 'sex', creatinine_mg_dl: 'creatinine', creatinine_umol_l: 'creatinine', cystatin_mg_l: 'cystatin', acr_mg_g: 'acr' }
-          const fieldErrors = Object.fromEntries(Object.entries(failure.errors || {})
-            .filter(([name, message]) => fieldNames[name] && typeof message === 'string')
-            .map(([name, message]) => [fieldNames[name], message]))
-          setFieldErrors(fieldErrors)
-          setCalculation({ error: typeof failure.detail === 'string' ? failure.detail : 'Revisa las entradas indicadas y sus unidades.' })
-        }
-      } else {
-        if (!response.ok) throw new Error('Servicio no disponible')
-        const result = await response.json()
-        if (!request.signal.aborted) setCalculation({ result })
-      }
-    } catch {
-      if (!request.signal.aborted) setCalculation({ error: 'El servicio de cálculo no está disponible. Inténtalo de nuevo.' })
-    }
-
-    requestAnimationFrame(() => {
-      if (!request.signal.aborted) panelRef.current?.focus()
-    })
+    return requestCalculation(body, setFieldErrors)
   }
 
   return (

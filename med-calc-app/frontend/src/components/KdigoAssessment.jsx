@@ -28,7 +28,7 @@ export default function KdigoAssessment({ assessment }) {
         <caption className="mb-2 text-left text-xs font-semibold text-slate-700">Matriz KDIGO G×A · CAC en mg/g</caption>
         <thead>
           <tr>
-            <th scope="col" className="w-12 pb-1 text-left">Filtrado</th>
+            <th scope="col" className="w-11 pb-1 text-left sm:w-12">Filtrado</th>
             {albuminuriaColumns.map(({ code, range }) => (
               <th key={code} scope="col" className="pb-1">{code}<span className="block font-normal text-slate-600">{range}</span></th>
             ))}
@@ -43,7 +43,7 @@ export default function KdigoAssessment({ assessment }) {
                 const selected = assessment.gfr_category === gfr && assessment.albuminuria_category === albuminuria
                 return (
                   <td key={albuminuria} aria-label={`${gfr} ${albuminuria}: riesgo ${riskStyles[risk].label.toLowerCase()}${selected ? '. Resultado seleccionado' : ''}`}
-                    className={`rounded-md px-1 py-2 ${riskStyles[risk].className} ${selected ? 'font-bold ring-2 ring-navy ring-inset' : ''}`}>
+                    className={`rounded-md px-0.5 py-2 [overflow-wrap:anywhere] sm:px-1 ${riskStyles[risk].className} ${selected ? 'font-bold ring-2 ring-navy ring-inset' : ''}`}>
                     {selected && <Icon name="check" className="mr-0.5 inline-block size-3" />}{riskStyles[risk].label}
                   </td>
                 )

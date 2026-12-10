@@ -5,6 +5,12 @@ dist/
 .vite/
 coverage/
 
+# Android: configuración local y claves de firma
+.gradle/
+local.properties
+*.jks
+*.keystore
+
 # Python / backend
 __pycache__/
 *.py[cod]
