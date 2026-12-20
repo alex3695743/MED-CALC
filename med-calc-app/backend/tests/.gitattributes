@@ -1,0 +1,10 @@
+# Keep the original byte representation of files pinned by the evidence manifest.
+*.py text eol=lf
+requirements.lock text eol=lf
+nephrology/egfr/data/reference-cases.json text eol=crlf
+nephrology/egfr/data/sources.json text eol=crlf
+nephrology/egfr/evidence/*.txt text eol=lf
+nephrology/egfr/evidence/*.json text eol=lf
+nephrology/egfr/evidence/*.png binary
+
+cardiology/score2/data/*.json text eol=lf

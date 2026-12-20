@@ -178,7 +178,16 @@ python -m pip install -r tests\requirements.lock
 python -m tests
 ```
 
-Las pruebas están reunidas en `backend/tests/test_suite.py`. Al finalizar, se muestra el resultado en la terminal y se genera el informe `backend/tests/reports/latest-report.json`.
+Las pruebas de eGFR se encuentran en `backend/tests/nephrology/egfr/`. El ejecutor admite filtros combinables y el modo estricto.
+
+```bat
+python -m tests --strict
+python -m tests --calculator egfr
+python -m tests --specialty nephrology
+python -m tests --calculator egfr --group equations
+```
+
+El informe global se guarda en `tests/reports/latest-report.json` y el de eGFR en `tests/reports/nephrology/egfr/latest-report.json`. Los grupos individuales escriben en `groups/<grupo>/` dentro de la carpeta de informes de la calculadora. Una ejecución filtrada conserva el último informe global.
 
 ## Identificación y trazabilidad
 

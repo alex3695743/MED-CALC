@@ -43,6 +43,28 @@ public class MedCalcPlugin extends Plugin {
         }
     }
 
+    @PluginMethod
+    public void validateScore2(PluginCall call) {
+        try {
+            respond(call, python().getModule("android_bridge").callAttr(
+                    "validate_score2", call.getString("payload", "null")));
+        } catch (RuntimeException error) {
+            call.reject("No se pudieron validar los datos de SCORE2.", "LOCAL_ENGINE");
+        }
+    }
+
+    @PluginMethod
+    public void calculateScore2(PluginCall call) {
+        try {
+            Python engine = python();
+            PyObject snapshot = engine.getModule("medcalc_snapshot").get("METADATA");
+            respond(call, engine.getModule("android_bridge").callAttr(
+                    "calculate_score2", call.getString("payload", "null"), snapshot));
+        } catch (RuntimeException error) {
+            call.reject("No se pudo calcular SCORE2 en el dispositivo.", "LOCAL_ENGINE");
+        }
+    }
+
     private void respond(PluginCall call, PyObject response) {
         JSObject result = new JSObject();
         result.put("json", response.toJava(String.class));

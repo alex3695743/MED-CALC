@@ -4,15 +4,25 @@ import argparse
 from pathlib import Path
 from shutil import copyfile
 
-from metadata import get_metadata
+from calculators.nephrology.egfr.metadata import get_metadata
+from calculators.cardiology.score2.catalog import COUNTRIES
 
 
 def stage(destination):
     source = Path(__file__).resolve().parent
     snapshot = get_metadata().model_dump(mode='json')
     destination.mkdir(parents=True, exist_ok=True)
-    for name in ('egfr.py', 'calculation.py', 'calculation_input.py', 'android_bridge.py'):
-        copyfile(source / name, destination / name)
+    copyfile(source / 'android_bridge.py', destination / 'android_bridge.py')
+    for folder in ('core', 'calculators'):
+        for path in (source / folder).rglob('*'):
+            if path.suffix != '.py' or path.name in ('routes.py', 'sources.py', 'metadata.py', 'revision.py'):
+                continue
+            target = destination / path.relative_to(source)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(path, target)
+    # Chaquopy puede importar código desde el APK sin extraer archivos JSON.
+    catalog = destination / 'calculators/cardiology/score2/countries.py'
+    catalog.write_text(f'COUNTRIES = {COUNTRIES!r}\n', encoding='utf-8')
     (destination / 'medcalc_snapshot.py').write_text(
         f'METADATA = {snapshot!r}\n', encoding='utf-8',
     )

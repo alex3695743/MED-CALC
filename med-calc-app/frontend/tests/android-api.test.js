@@ -7,7 +7,7 @@ globalThis.androidBridge = {}
 globalThis.Capacitor = {
   PluginHeaders: [{
     name: 'MedCalc',
-    methods: ['calculate', 'getMetadata'].map(name => ({ name, rtype: 'promise' })),
+    methods: ['calculate', 'getMetadata', 'calculateScore2'].map(name => ({ name, rtype: 'promise' })),
   }],
   async nativePromise(plugin, method, options) {
     calls.push({ plugin, method, options })
@@ -45,4 +45,24 @@ test('Android conserva los errores por campo y descarta respuestas canceladas', 
   controller.abort()
   resolve({ status: 200, data: {} })
   await assert.rejects(pending, { name: 'AbortError' })
+})
+
+
+test('SCORE2 utiliza el plugin sin HTTP y conserva las exclusiones', async () => {
+  const { calculateScore2 } = await import('../src/api/score2.js')
+  const input = { age: 75, country: 'ES' }
+  const data = { display_percent: 18.6, applicability: { informational_only: false, exclusions: [] },
+    clinical_assessment: { reasons: [] }, warnings: [], categories: [{}], trace: { calculator_id: 'score2', terms: {} } }
+  nativeResponse = { status: 200, data }
+  assert.deepEqual(await calculateScore2(input), data)
+  assert.deepEqual(calls.at(-1), {
+    plugin: 'MedCalc', method: 'calculateScore2', options: { payload: JSON.stringify(input) },
+  })
+  const informational = { ...data, applicability: { informational_only: true, exclusions: ['ascvd'] },
+    clinical_assessment: { level: 'very_high', reasons: [{ code: 'ascvd' }] }, warnings: ['Solo informativo'] }
+  nativeResponse = { status: 200, data: informational }
+  assert.deepEqual(await calculateScore2(input), informational)
+  const failure = { pending: ['ascvd'] }
+  nativeResponse = { status: 422, data: failure }
+  await assert.rejects(() => calculateScore2(input), { status: 422, data: failure })
 })

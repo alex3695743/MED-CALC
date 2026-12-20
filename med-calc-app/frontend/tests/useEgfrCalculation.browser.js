@@ -1,6 +1,6 @@
 import { act, createElement, StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { useEgfrCalculation } from '../src/hooks/useEgfrCalculation.js'
+import { useEgfrCalculation } from '../src/calculators/nephrology/egfr/useEgfrCalculation.js'
 
 // Estas pruebas montan React en un DOM real. Ejecutar mediante pnpm test:hooks.
 globalThis.IS_REACT_ACT_ENVIRONMENT = true

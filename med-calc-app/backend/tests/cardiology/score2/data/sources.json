@@ -1,0 +1,73 @@
+{
+  "reference_set_version": "0.2.1",
+  "review": {
+    "clinical_signoff": "pending"
+  },
+  "references": [
+    "Memoria Personal MED-CALC",
+    "10.1093/eurheartj.ehad260",
+    "10.1093/eurheartj.ehab761",
+    "10.1093/eurheartj.ehab312",
+    "10.1093/eurheartj.ehab484",
+    "10.1093/eurheartj.ehab309",
+    "10.1093/eurheartj.ehad192",
+    "10.1093/eurheartj.ehaf190"
+  ],
+  "limitations": "SCORE2-OP, calibration conflict between method and examples in low-risk region.",
+  "diabetes_examples": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361012/pdf/#page=2",
+    "note": "Graphical abstract, 16 values. Newly diagnosed woman in moderate region: narrative 7.9%, graphic 7.6%, supplementary Table 1 gives 7.588%."
+  },
+  "pending_criteria": [
+    "SCORE2-OP publication inconsistency (implementation uses Table 1)",
+    "Android device",
+    "Clinical review"
+  ],
+  "units_and_precision": "Compare percentages at published precision. Classify unrounded values.",
+  "op_supplement": {
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/9b6ae3ce-c7a3-4cdc-90e2-4222adf48505/content",
+    "sha256": "5ad3f620754bbf244b93ccf9d09b31b9d157edd625a0580b1d76782e8dc9b973",
+    "note": "Cambridge accepted version, pp. 12-14. Table 2 directs use of Table 1. Table 3 prints negative LPs but substitutes positive values, in agreement with the sum. Table 3 uses other low-risk scales. Both calculations recorded."
+  },
+  "discrepancy_rule": "Use Table 1 as directed by Table 2. Retain Table 3 examples for comparison. Check Mediately at one decimal and CardioTeca/MDCalc against their formulas. Clinical review remains pending.",
+  "op_external": {
+    "Mediately": {
+      "url": "https://mediately.co/es/tools/conditions/score2-calculadora-riesgo-cardiovascular-primaria",
+      "method": "observed_display",
+      "percent": {
+        "M": 18.6,
+        "F": 15.2
+      }
+    },
+    "CardioTeca": {
+      "url": "https://www.cardioteca.com/calculadoras-prevencion-cardiovascular/7785-calculadora-score2-score2-op-y-score2-diabetes-riesgo-cardiovascular-integrado-segun-guias-esc-2021-2025.html",
+      "formula": "https://www.cardioteca.com/files/calculadoras/score2-v2.js",
+      "method": "formula_reconstruction",
+      "note": "CT and HDL converted to mg/dL by multiplying by 38.67 before applying the published function.",
+      "scales": {
+        "M": [
+          -0.34,
+          1.19
+        ],
+        "F": [
+          -0.52,
+          1.01
+        ]
+      }
+    },
+    "MDCalc": {
+      "url": "https://www.mdcalc.com/calc/10503/score2-older-persons-score2-op",
+      "method": "formula_reconstruction",
+      "scales": {
+        "M": [
+          -0.34,
+          1.19
+        ],
+        "F": [
+          -0.52,
+          1.01
+        ]
+      }
+    }
+  }
+}

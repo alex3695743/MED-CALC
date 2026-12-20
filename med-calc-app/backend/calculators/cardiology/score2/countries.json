@@ -1,0 +1,226 @@
+{
+  "BE": {
+    "name": "Bélgica",
+    "region": "low"
+  },
+  "DK": {
+    "name": "Dinamarca",
+    "region": "low"
+  },
+  "ES": {
+    "name": "España",
+    "region": "low"
+  },
+  "FR": {
+    "name": "Francia",
+    "region": "low"
+  },
+  "IL": {
+    "name": "Israel",
+    "region": "low"
+  },
+  "LU": {
+    "name": "Luxemburgo",
+    "region": "low"
+  },
+  "NO": {
+    "name": "Noruega",
+    "region": "low"
+  },
+  "NL": {
+    "name": "Países Bajos",
+    "region": "low"
+  },
+  "GB": {
+    "name": "Reino Unido",
+    "region": "low"
+  },
+  "CH": {
+    "name": "Suiza",
+    "region": "low"
+  },
+  "DE": {
+    "name": "Alemania",
+    "region": "moderate"
+  },
+  "AT": {
+    "name": "Austria",
+    "region": "moderate"
+  },
+  "CY": {
+    "name": "Chipre",
+    "region": "moderate"
+  },
+  "SI": {
+    "name": "Eslovenia",
+    "region": "moderate"
+  },
+  "FI": {
+    "name": "Finlandia",
+    "region": "moderate"
+  },
+  "GR": {
+    "name": "Grecia",
+    "region": "moderate"
+  },
+  "IE": {
+    "name": "Irlanda",
+    "region": "moderate"
+  },
+  "IS": {
+    "name": "Islandia",
+    "region": "moderate"
+  },
+  "IT": {
+    "name": "Italia",
+    "region": "moderate"
+  },
+  "MT": {
+    "name": "Malta",
+    "region": "moderate"
+  },
+  "PT": {
+    "name": "Portugal",
+    "region": "moderate"
+  },
+  "SM": {
+    "name": "San Marino",
+    "region": "moderate"
+  },
+  "SE": {
+    "name": "Suecia",
+    "region": "moderate"
+  },
+  "AL": {
+    "name": "Albania",
+    "region": "high"
+  },
+  "BA": {
+    "name": "Bosnia y Herzegovina",
+    "region": "high"
+  },
+  "HR": {
+    "name": "Croacia",
+    "region": "high"
+  },
+  "SK": {
+    "name": "Eslovaquia",
+    "region": "high"
+  },
+  "EE": {
+    "name": "Estonia",
+    "region": "high"
+  },
+  "HU": {
+    "name": "Hungría",
+    "region": "high"
+  },
+  "KZ": {
+    "name": "Kazajistán",
+    "region": "high"
+  },
+  "PL": {
+    "name": "Polonia",
+    "region": "high"
+  },
+  "CZ": {
+    "name": "República Checa",
+    "region": "high"
+  },
+  "TR": {
+    "name": "Turquía",
+    "region": "high"
+  },
+  "DZ": {
+    "name": "Argelia",
+    "region": "very_high"
+  },
+  "AM": {
+    "name": "Armenia",
+    "region": "very_high"
+  },
+  "AZ": {
+    "name": "Azerbaiyán",
+    "region": "very_high"
+  },
+  "BY": {
+    "name": "Bielorrusia",
+    "region": "very_high"
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "region": "very_high"
+  },
+  "EG": {
+    "name": "Egipto",
+    "region": "very_high"
+  },
+  "GE": {
+    "name": "Georgia",
+    "region": "very_high"
+  },
+  "KG": {
+    "name": "Kirguistán",
+    "region": "very_high"
+  },
+  "LV": {
+    "name": "Letonia",
+    "region": "very_high"
+  },
+  "LB": {
+    "name": "Líbano",
+    "region": "very_high"
+  },
+  "LY": {
+    "name": "Libia",
+    "region": "very_high"
+  },
+  "LT": {
+    "name": "Lituania",
+    "region": "very_high"
+  },
+  "MK": {
+    "name": "Macedonia del Norte",
+    "region": "very_high"
+  },
+  "MA": {
+    "name": "Marruecos",
+    "region": "very_high"
+  },
+  "MD": {
+    "name": "Moldavia",
+    "region": "very_high"
+  },
+  "ME": {
+    "name": "Montenegro",
+    "region": "very_high"
+  },
+  "RO": {
+    "name": "Rumanía",
+    "region": "very_high"
+  },
+  "RU": {
+    "name": "Rusia",
+    "region": "very_high"
+  },
+  "RS": {
+    "name": "Serbia",
+    "region": "very_high"
+  },
+  "SY": {
+    "name": "Siria",
+    "region": "very_high"
+  },
+  "TN": {
+    "name": "Túnez",
+    "region": "very_high"
+  },
+  "UA": {
+    "name": "Ucrania",
+    "region": "very_high"
+  },
+  "UZ": {
+    "name": "Uzbekistán",
+    "region": "very_high"
+  }
+}

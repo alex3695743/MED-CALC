@@ -6,7 +6,7 @@ def venvPython = new File(backendDir, System.getProperty('os.name').startsWith('
         ? '.venv/Scripts/python.exe' : '.venv/bin/python')
 def localPython = providers.gradleProperty('medCalcPython').getOrElse(
         venvPython.isFile() ? venvPython.absolutePath : 'python')
-def stagedPython = layout.buildDirectory.dir('medcalc/python')
+def stagedPython = layout.buildDirectory.dir('medcalc/modules/python')
 
 def stageMedCalcPython = tasks.register('stageMedCalcPython', Exec) {
     outputs.dir(stagedPython)

@@ -1,0 +1,2800 @@
+{
+  "generated_at_utc": "2026-12-20T20:53:57.754051+00:00",
+  "status": "PASSED",
+  "strict_mode": true,
+  "exit_code": 0,
+  "python": "3.14.4",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "reference_set_version": "0.2.1",
+  "clinical_signoff": "pending",
+  "test_methods": 22,
+  "observations_by_kind": {
+    "ehab312_calibration_conflict": 2,
+    "memory": 3,
+    "ehab309": 4,
+    "ehad260": 16,
+    "observed_display": 2,
+    "formula_reconstruction": 4
+  },
+  "events_by_status": {
+    "passed": 384
+  },
+  "maximum_raw_absolute_error": null,
+  "events": [
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='{\"age\": 55, \"sex\": \"M\", \"country\": \"ES\", \"smoker\": false, \"diabetes\": \"none\", \"sbp_mmhg\": 140, \"total_cholesterol\": 220, \"hdl_cholesterol\": 50, \"cholesterol_unit\": \"mg/dL\", \"ascvd\": false, \"familial_hypercholesterolemia\": false, \"chronic_kidney_disease\": false, \"lipid_lowering_therapy\": false}')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='{\"age\": 55, \"sex\": \"M\", \"country\": \"ES\", \"smoker\": false, \"diabetes\": \"type2\", \"sbp_mmhg\": 140, \"total_cholesterol\": 220, \"hdl_cholesterol\": 50, \"cholesterol_unit\": \"mg/dL\", \"ascvd\": false, \"familial_hypercholesterolemia\": false, \"chronic_kidney_disease\": false, \"lipid_lowering_therapy\": false, \"age_at_diagnosis\": 50, \"hba1c\": 53, \"hba1c_unit\": \"mmol/mol\", \"egfr\": 80, \"egfr_source\": \"CKD-EPI 2009\", \"severe_target_organ_damage\": false}')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='{\"age\": 70, \"sex\": \"M\", \"country\": \"ES\", \"smoker\": false, \"diabetes\": \"none\", \"sbp_mmhg\": 140, \"total_cholesterol\": 220, \"hdl_cholesterol\": 50, \"cholesterol_unit\": \"mg/dL\", \"ascvd\": false, \"familial_hypercholesterolemia\": false, \"chronic_kidney_disease\": false, \"lipid_lowering_therapy\": false}')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='{}')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='null')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_parity (tests.cardiology.score2.test_android.AndroidTests.test_parity) (body='{')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_android.AndroidTests.test_parity",
+      "status": "passed"
+    },
+    {
+      "id": "tests.cardiology.score2.test_android.AndroidTests.test_staged_without_web_dependencies",
+      "status": "passed"
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 50, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 50, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 50, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 50, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 60, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 70, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 89, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 75, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': True, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_staged_calculation (tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'unknown', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_calculation.CalculationTests.test_android_staged_calculation",
+      "status": "passed"
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 90, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 1e+300, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 70, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 0, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'invalid', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_no_result_on_invalid_or_incomplete (tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete) (case={'age': 55, 'sex': 'M', 'country': 'XX', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_calculation.CalculationTests.test_no_result_on_invalid_or_incomplete",
+      "status": "passed"
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 70, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 75, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'DE', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'PL', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_alternative_formula (tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula) (case={'age': 89, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_calculation.CalculationTests.test_op_alternative_formula",
+      "status": "passed"
+    },
+    {
+      "id": "test_op_supplement (tests.cardiology.score2.test_calculation.CalculationTests.test_op_supplement) (sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_op_supplement (tests.cardiology.score2.test_calculation.CalculationTests.test_op_supplement) (sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_calculation.CalculationTests.test_op_supplement",
+      "status": "passed"
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='memory', case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='memory', case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='memory', case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehab309', case={'age': 50, 'sex': 'M', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehab309', case={'age': 50, 'sex': 'F', 'country': 'ES', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehab309', case={'age': 50, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehab309', case={'age': 50, 'sex': 'F', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 60, 'hba1c': 50, 'hba1c_unit': 'mmol/mol', 'egfr': 90, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'DE', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'PL', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'M', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_and_memory (tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory) (source='ehad260', case={'age': 60, 'sex': 'F', 'country': 'RO', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 5.5, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 70, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_calculation.CalculationTests.test_published_and_memory",
+      "status": "passed"
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=2.4999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=2.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=2.5000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=7.499999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=7.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=0, risk=7.500000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=40, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=2.4999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=2.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=2.5000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=7.499999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=7.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=0, risk=7.500000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=49, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=4.999999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=5.000000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=0, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=50, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=4.999999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=5.000000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=0, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2', age=69, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=7.499999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=7.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=7.500000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=14.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=15)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=0, risk=15.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=70, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=7.499999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=7.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=7.500000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=14.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=15)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=0, risk=15.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=1.9999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=2.0000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-OP', age=89, guide=1, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=4.999999999999999)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=5.000000000000001)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=9.999999999999998)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=10)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=10.000000000000002)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=19.999999999999996)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=20)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_exact_thresholds_and_neighbours (tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours) (model='SCORE2-Diabetes', age=55, guide=0, risk=20.000000000000004)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_classification.ClassificationTests.test_exact_thresholds_and_neighbours",
+      "status": "passed"
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 185, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 311, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 55, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 44, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': True, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_android_clinical_parity (tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2021', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_clinical.ClinicalTests.test_android_clinical_parity",
+      "status": "passed"
+    },
+    {
+      "id": "test_floor_never_lowers_risk (tests.cardiology.score2.test_clinical.ClinicalTests.test_floor_never_lowers_risk) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 185, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_floor_never_lowers_risk (tests.cardiology.score2.test_clinical.ClinicalTests.test_floor_never_lowers_risk) (case={'age': 80, 'sex': 'M', 'country': 'RO', 'smoker': True, 'diabetes': 'none', 'sbp_mmhg': 185, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_floor_never_lowers_risk (tests.cardiology.score2.test_clinical.ClinicalTests.test_floor_never_lowers_risk) (case={'age': 50, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 55, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_clinical.ClinicalTests.test_floor_never_lowers_risk",
+      "status": "passed"
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 184, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 44.99, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 43, 'egfr_source': 'unknown', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2021', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 190, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': True, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': True, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': True, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_informational_results (tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results) (data={'age': 75, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': True, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_clinical.ClinicalTests.test_informational_results",
+      "status": "passed"
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 179.99, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 180, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 310, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 310.01, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 8, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 8.001, 'hdl_cholesterol': 1.3, 'cholesterol_unit': 'mmol/L', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 60, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 59.99, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 45, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_thresholds (tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds) (data={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 180, 'total_cholesterol': 311, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 50, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_clinical.ClinicalTests.test_thresholds",
+      "status": "passed"
+    },
+    {
+      "id": "test_memory (tests.cardiology.score2.test_coefficients.CoefficientTests.test_memory) (expected=4.576)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_memory (tests.cardiology.score2.test_coefficients.CoefficientTests.test_memory) (expected=7.475)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_memory (tests.cardiology.score2.test_coefficients.CoefficientTests.test_memory) (expected=7.96)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_coefficients.CoefficientTests.test_memory",
+      "status": "passed"
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='ES', sex='M', expected=8.4)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='ES', sex='F', expected=6.1)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='DE', sex='M', expected=11.0)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='DE', sex='F', expected=7.6)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='PL', sex='M', expected=12.5)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='PL', sex='F', expected=11.1)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='RO', sex='M', expected=20.3)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='RO', sex='F', expected=20.6)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='ES', sex='M', expected=12.9)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='ES', sex='F', expected=9.8)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='DE', sex='M', expected=17.2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='DE', sex='F', expected=12.7)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='PL', sex='M', expected=21.0)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='PL', sex='F', expected=20.4)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='RO', sex='M', expected=31.2)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_published_diabetes (tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes) (country='RO', sex='F', expected=34.0)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_coefficients.CoefficientTests.test_published_diabetes",
+      "status": "passed"
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=55, diabetes='none', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=55, diabetes='none', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=55, diabetes='type2', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=55, diabetes='type2', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=75, diabetes='none', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_regional_order (tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order) (age=75, diabetes='none', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_coefficients.CoefficientTests.test_regional_order",
+      "status": "passed"
+    },
+    {
+      "id": "tests.cardiology.score2.test_integrity.IntegrityTests.test_manifest",
+      "status": "passed"
+    },
+    {
+      "id": "tests.cardiology.score2.test_integrity.IntegrityTests.test_selector_matches_catalog",
+      "status": "passed"
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='Mediately', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='CardioTeca', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='MDCalc', sex='M')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='Mediately', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='CardioTeca', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_external_references (tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references) (source='MDCalc', sex='F')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_op_external.ExternalOpTests.test_external_references",
+      "status": "passed"
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=39, model=None)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=40, model='SCORE2')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=69, model='SCORE2')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=70, model='SCORE2-OP')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=89, model='SCORE2-OP')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=90, model=None)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=39, model=None)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=40, model='SCORE2-Diabetes')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=69, model='SCORE2-Diabetes')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=70, model=None)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_age (tests.cardiology.score2.test_validation.ValidationTests.test_age) (age=89, model=None)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_validation.ValidationTests.test_age",
+      "status": "passed"
+    },
+    {
+      "id": "test_eligibility (tests.cardiology.score2.test_validation.ValidationTests.test_eligibility) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': True, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_eligibility (tests.cardiology.score2.test_validation.ValidationTests.test_eligibility) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_eligibility (tests.cardiology.score2.test_validation.ValidationTests.test_eligibility) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'none', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': True, 'lipid_lowering_therapy': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_eligibility (tests.cardiology.score2.test_validation.ValidationTests.test_eligibility) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 44.99, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': False})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_eligibility (tests.cardiology.score2.test_validation.ValidationTests.test_eligibility) (case={'age': 55, 'sex': 'M', 'country': 'ES', 'smoker': False, 'diabetes': 'type2', 'sbp_mmhg': 140, 'total_cholesterol': 220, 'hdl_cholesterol': 50, 'cholesterol_unit': 'mg/dL', 'ascvd': False, 'familial_hypercholesterolemia': False, 'chronic_kidney_disease': False, 'lipid_lowering_therapy': False, 'age_at_diagnosis': 50, 'hba1c': 53, 'hba1c_unit': 'mmol/mol', 'egfr': 80, 'egfr_source': 'CKD-EPI 2009', 'severe_target_organ_damage': True})",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_validation.ValidationTests.test_eligibility",
+      "status": "passed"
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='age', value=True)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='sex', value=[])",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='country', value='US')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='country', value=[])",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='diabetes', value='type1')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='smoker', value=1)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='sbp_mmhg', value=0)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='total_cholesterol', value=50)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='hdl_cholesterol', value=221)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='egfr', value=0)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='hba1c', value=nan)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='hba1c_unit', value='mg/dL')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='age_at_diagnosis', value=56)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='region', value='low')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='model', value='SCORE2')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='egfr', value=10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='ascvd', value='false')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (field='egfr', value=inf)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (missing='egfr_source')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (missing='hba1c')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (missing='egfr')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (missing='age_at_diagnosis')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "test_invalid_inputs (tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs) (missing='hba1c_unit')",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "tests.cardiology.score2.test_validation.ValidationTests.test_invalid_inputs",
+      "status": "passed"
+    },
+    {
+      "id": "tests.cardiology.score2.test_validation.ValidationTests.test_units",
+      "status": "passed"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "ehab312_calibration_conflict",
+      "inputs": {
+        "age": 75,
+        "sex": "M",
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "uncalibrated": 29.65884753824639,
+      "expected_raw": 29.7,
+      "method_percent": 18.5621036609676,
+      "example_percent": 19.3,
+      "example_replayed": 19.30037161974898
+    },
+    {
+      "kind": "ehab312_calibration_conflict",
+      "inputs": {
+        "age": 75,
+        "sex": "F",
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "uncalibrated": 24.42411723187765,
+      "expected_raw": 24.4,
+      "method_percent": 15.158016366687226,
+      "example_percent": 14.0,
+      "example_replayed": 13.972963380469883
+    },
+    {
+      "kind": "memory",
+      "inputs": {
+        "age": 55,
+        "sex": "M",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 220,
+        "hdl_cholesterol": 50,
+        "cholesterol_unit": "mg/dL",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 4.576,
+      "actual": 4.576347611252562,
+      "decimals": 3,
+      "difference": 0.00034761125256199676
+    },
+    {
+      "kind": "memory",
+      "inputs": {
+        "age": 55,
+        "sex": "M",
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 220,
+        "hdl_cholesterol": 50,
+        "cholesterol_unit": "mg/dL",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 7.475,
+      "actual": 7.4748150653171015,
+      "decimals": 3,
+      "difference": 0.0001849346828981524
+    },
+    {
+      "kind": "memory",
+      "inputs": {
+        "age": 55,
+        "sex": "M",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 220,
+        "hdl_cholesterol": 50,
+        "cholesterol_unit": "mg/dL",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 53,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 80,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 7.96,
+      "actual": 7.9599106156011015,
+      "decimals": 3,
+      "difference": 8.938439889849548e-05
+    },
+    {
+      "kind": "ehab309",
+      "inputs": {
+        "age": 50,
+        "sex": "M",
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 5.9,
+      "actual": 5.913255030512925,
+      "decimals": 1,
+      "difference": 0.013255030512924648
+    },
+    {
+      "kind": "ehab309",
+      "inputs": {
+        "age": 50,
+        "sex": "F",
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 4.2,
+      "actual": 4.215488871095854,
+      "decimals": 1,
+      "difference": 0.015488871095853618
+    },
+    {
+      "kind": "ehab309",
+      "inputs": {
+        "age": 50,
+        "sex": "M",
+        "country": "RO",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 14.0,
+      "actual": 14.048633498766636,
+      "decimals": 1,
+      "difference": 0.0486334987666357
+    },
+    {
+      "kind": "ehab309",
+      "inputs": {
+        "age": 50,
+        "sex": "F",
+        "country": "RO",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false
+      },
+      "expected": 13.7,
+      "actual": 13.700476368024889,
+      "decimals": 1,
+      "difference": 0.0004763680248895952
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 8.4,
+      "actual": 8.392821351236009,
+      "decimals": 1,
+      "difference": 0.007178648763991546
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 6.1,
+      "actual": 6.097341138794874,
+      "decimals": 1,
+      "difference": 0.0026588612051252625
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "DE",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 11.0,
+      "actual": 10.956206164300605,
+      "decimals": 1,
+      "difference": 0.04379383569939499
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "DE",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 7.6,
+      "actual": 7.588185928578604,
+      "decimals": 1,
+      "difference": 0.011814071421395234
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "PL",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 12.5,
+      "actual": 12.498817317708898,
+      "decimals": 1,
+      "difference": 0.0011826822911018553
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "PL",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 11.1,
+      "actual": 11.141406611412776,
+      "decimals": 1,
+      "difference": 0.041406611412776684
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "RO",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 20.3,
+      "actual": 20.272258437234388,
+      "decimals": 1,
+      "difference": 0.02774156276561257
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "RO",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 60,
+        "hba1c": 50,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 90,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 20.6,
+      "actual": 20.626194571990126,
+      "decimals": 1,
+      "difference": 0.02619457199012487
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 12.9,
+      "actual": 12.88370053001466,
+      "decimals": 1,
+      "difference": 0.0162994699853396
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "ES",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 9.8,
+      "actual": 9.807808165476843,
+      "decimals": 1,
+      "difference": 0.007808165476841822
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "DE",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 17.2,
+      "actual": 17.186412719902393,
+      "decimals": 1,
+      "difference": 0.01358728009760668
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "DE",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 12.7,
+      "actual": 12.704373717085241,
+      "decimals": 1,
+      "difference": 0.004373717085242035
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "PL",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 21.0,
+      "actual": 20.982289337810297,
+      "decimals": 1,
+      "difference": 0.017710662189703186
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "PL",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 20.4,
+      "actual": 20.449203685598146,
+      "decimals": 1,
+      "difference": 0.04920368559814747
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "M",
+        "country": "RO",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 31.2,
+      "actual": 31.242488204954057,
+      "decimals": 1,
+      "difference": 0.04248820495405781
+    },
+    {
+      "kind": "ehad260",
+      "inputs": {
+        "age": 60,
+        "sex": "F",
+        "country": "RO",
+        "smoker": false,
+        "diabetes": "type2",
+        "sbp_mmhg": 140,
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "cholesterol_unit": "mmol/L",
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "age_at_diagnosis": 50,
+        "hba1c": 70,
+        "hba1c_unit": "mmol/mol",
+        "egfr": 60,
+        "egfr_source": "CKD-EPI 2009",
+        "severe_target_organ_damage": false
+      },
+      "expected": 34.0,
+      "actual": 34.01463894013407,
+      "decimals": 1,
+      "difference": 0.014638940134069856
+    },
+    {
+      "kind": "observed_display",
+      "source": "Mediately",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "M"
+      },
+      "expected": 18.6,
+      "actual": 18.6,
+      "difference": 0.0
+    },
+    {
+      "kind": "formula_reconstruction",
+      "source": "CardioTeca",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "M"
+      },
+      "expected": 18.5621036609676,
+      "actual": 18.5621036609676,
+      "difference": 0.0
+    },
+    {
+      "kind": "formula_reconstruction",
+      "source": "MDCalc",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "M"
+      },
+      "expected": 18.5621036609676,
+      "actual": 18.5621036609676,
+      "difference": 0.0
+    },
+    {
+      "kind": "observed_display",
+      "source": "Mediately",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "F"
+      },
+      "expected": 15.2,
+      "actual": 15.2,
+      "difference": 0.0
+    },
+    {
+      "kind": "formula_reconstruction",
+      "source": "CardioTeca",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "F"
+      },
+      "expected": 15.158016366687232,
+      "actual": 15.158016366687226,
+      "difference": 5.329070518200751e-15
+    },
+    {
+      "kind": "formula_reconstruction",
+      "source": "MDCalc",
+      "inputs": {
+        "age": 75,
+        "country": "ES",
+        "smoker": true,
+        "diabetes": "none",
+        "sbp_mmhg": 140,
+        "cholesterol_unit": "mmol/L",
+        "total_cholesterol": 5.5,
+        "hdl_cholesterol": 1.3,
+        "ascvd": false,
+        "familial_hypercholesterolemia": false,
+        "chronic_kidney_disease": false,
+        "lipid_lowering_therapy": false,
+        "sex": "F"
+      },
+      "expected": 15.158016366687232,
+      "actual": 15.158016366687226,
+      "difference": 5.329070518200751e-15
+    }
+  ],
+  "tested_files_sha256": {
+    "android_bridge.py": "af654e4a04b0635959cedd54db46392cff27cee833e1ca0aa6f6aa30349a6128",
+    "calculation.py": "3f9a32274abf3958ba8f5148bb377537d57e34e206ee518e4592a8292734e9e3",
+    "calculation_input.py": "3fc7ae87810f68f1f40ec7726490e9353e54ed9c17f396b5ce3bbab8b05e6c39",
+    "egfr.py": "3f2623399735e021be0d91ce32809288ae6b1a0e04f109b39b70f0e731054139",
+    "main.py": "fcefbea2e1a3e897398bbbf48fbbfc6e30b41f863aaa1d14cd2fab32c48870e4",
+    "metadata.py": "05de41ad5ed07fc4a4033130c0e286e4c0e12d2f3a26582e31d2885b59b59265",
+    "stage_android.py": "209148399f2f0729b9d0a5e2861fa16f008b416f4e1cfac99e5e93f44121c610",
+    "requirements.txt": "a6a0e184f00650f7617e70e6618774b8071755c88a0cbb3cf197a1247793bbd1",
+    "core/conversions.py": "ace2309fad044b4f24566137687d6bedf2427b8e47eb51099331dc6d8e12be49",
+    "core/revision.py": "680c91202446665c0e7269535d1eb5b7213a691ac833abfc1423bd652ce8fe70",
+    "core/sources.py": "beb0cf4daeda040cddf6761223c067bd6a3827a43daa8a03e034cbf6caf00bb4",
+    "core/validation.py": "b96966ba2e7ed2990b2ba6000e14020cb81bd29ca6bb170dc3e5f1be45693569",
+    "core/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/cardiology/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/nephrology/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/nephrology/egfr/calculation.py": "f38d61020d1a1d59a840d18dda2dbe98f0a99f5cc3a62a9e0b714d6111f8d0e7",
+    "calculators/nephrology/egfr/classification.py": "3c48e1ded5fed2f168b5cb6c9b45846514545c9c9cba8c158bc7974e76c24c06",
+    "calculators/nephrology/egfr/equations.py": "7cd8ca01c3520f80bc37009cbf65904c8e9c1e8eeeef482d77c20a428e79f91c",
+    "calculators/nephrology/egfr/metadata.py": "e29093c4673300b2301a7e370436c99a2ca803869f1dcc2b2bd213929ad2e466",
+    "calculators/nephrology/egfr/routes.py": "6001a63f1043a90be7155fa2eba639782242a2dc98f1d41ad2b65ca5060a44c8",
+    "calculators/nephrology/egfr/validation.py": "c70e0a3c159d05760656cb10f0ae3ab0aa53151ec9f87a34f49e8fb7b1ef3e70",
+    "calculators/nephrology/egfr/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/cardiology/score2/calculation.py": "0cd56ff72ead3458073b4b27517db70e4135acad53fe7ee14220dbef08a05401",
+    "calculators/cardiology/score2/catalog.py": "bb1846f26040292f7ce7a99de0224d293d12346e011aeca712cc85507544b264",
+    "calculators/cardiology/score2/classification.py": "4a658f15ba607ab63bdaef948a5d87798de70930eaf790893435b39b4aff60c0",
+    "calculators/cardiology/score2/coefficients.py": "1494a10c1ccf40ae25edee7980b3bd6caba1928bbf195e33abf7d4741821ee3c",
+    "calculators/cardiology/score2/countries.py": "1e970e2f7f4eca3900be1f9ca558435719515c8b9b7a5ecd5ee1e21abb287f3e",
+    "calculators/cardiology/score2/equations.py": "362f601cc731f639fb143cc3bc80e246b36bc69913f395777fce1db23559460f",
+    "calculators/cardiology/score2/routes.py": "446dbc3a8245e6254cb6511444ca65e3299977efe7072e9614303d8ff04ead22",
+    "calculators/cardiology/score2/validation.py": "4453ddf065bba01a6f57875633c375f6c01d35bea1862bb7cbbcbb202f0f8dcd",
+    "calculators/cardiology/score2/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "calculators/cardiology/score2/countries.json": "5f0a343ecd0290bca1fb82cf19c8f8f3e9de0dbec60b4d740b7deb7b5c0e72d0",
+    "tests/requirements.lock": "c2b4bd4f1dbbc9eec4a63a0d957ca0d291fed90cd687225547473c2d504e6ba6",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/__main__.py": "b14979ca25a109a2db4224148468e7872e639e5c9b36e2d0747f312b91bad999",
+    "tests/cardiology/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "tests/cardiology/score2/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "tests/cardiology/score2/fixtures.py": "f101d1b60e789f5cf910d209680d8c5e8caee33d4fa1cfa2010b1404045482c1",
+    "tests/cardiology/score2/test_android.py": "3c8687a5492d60f9542875ad55316bf429ce200b1fd4d2f851b50dfd606f551f",
+    "tests/cardiology/score2/test_calculation.py": "73bd8d12209003cd55de5845c50ed9f90e872241d615fa4ad93e480216e96b87",
+    "tests/cardiology/score2/test_classification.py": "5fb4d079281904d3c8f6e2a059e39a8376990ea646885e3ba8c42e229da859a9",
+    "tests/cardiology/score2/test_clinical.py": "2b5d2d45c7b2e0809dacef9e1cd0e8b9f6c80f688e41d1b234eed035f809e028",
+    "tests/cardiology/score2/test_coefficients.py": "d4239f2870b2a29c2af61a975c98bd8e45cff69bf5be7bf43108fadceb34624f",
+    "tests/cardiology/score2/test_integrity.py": "934d2ac187357e2faa77b976d47c5014b518f8779a0d7c9545d1e712c87d761a",
+    "tests/cardiology/score2/test_op_external.py": "009c55862d3a48b39982dc4e93563ee524a56ea3c6ff8ac5390e01276777e727",
+    "tests/cardiology/score2/test_validation.py": "06a3e0bd29168ff463c41f7082300d1fa67521480c19293b4e5d70ee846b05f0",
+    "tests/common/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "tests/common/api_client.py": "067106390114970a2c82e3d6359c5ce343eac902dc058dc434ff789076aced44",
+    "tests/common/integrity.py": "27f9289075c7848353da0c3259d6a6badd056e64757892fc30c2331f50cba958",
+    "tests/common/reporting.py": "e9c8e37f53da94ca9236c71f21ad29d843948d1d174d992ef444aca077ef37b9",
+    "tests/nephrology/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "tests/nephrology/egfr/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "tests/nephrology/egfr/fixtures.py": "cbd242b8b64f4404c64b064ae8b2a287940cf9016eb4183876ac01451deca642",
+    "tests/nephrology/egfr/generate_reference.py": "55aa4d96340be8c52efbf8da63c09b390bd44f979e465071a854d8bcca10a9f5",
+    "tests/nephrology/egfr/reference.py": "7557430f0d991b1bede26cc704d50d322f15af182456d5e9ba7d05fda2407008",
+    "tests/nephrology/egfr/test_android.py": "3553ce1d20b667654d6869a92feca00622c3075402dd59f18c464b0317480221",
+    "tests/nephrology/egfr/test_api.py": "eb1f4a227f2a2594065e16c5870c9a8bf94b2d2b98a90d377d02d6cd00e5b55e",
+    "tests/nephrology/egfr/test_classification.py": "2db1735a87ed25bd289827cb606b24948e11bb597b6d2a41f6489d91c2932a76",
+    "tests/nephrology/egfr/test_conversions.py": "bb2abe4c18edfb098f705dfa3469e7fec637ae61683753aacbf693c75d60e910",
+    "tests/nephrology/egfr/test_discrepancy.py": "73a3b7d433d702070e969d31d9ebcaab6d309279c60ea2c06f670910aca845ff",
+    "tests/nephrology/egfr/test_equations.py": "70ebf54bb5bd4191ff1036d997c26bf8946a256bf3442a7a5c5a51003b40f85e",
+    "tests/nephrology/egfr/test_integrity.py": "08a95d34e3b741f711e7e49de0ead9dbe9552688ba9db7c17fdcaa1e48a93a6a",
+    "tests/nephrology/egfr/test_metadata.py": "8671c9e1f1ee5a7ce3edcfe27e31df2818cb800f31e9a8f9fe24283bc816a293",
+    "tests/nephrology/egfr/test_reference.py": "7cd965b298535f4b078a879ccb6161f9ecb8bd0cff4b9e5e01c099dfaf00d84d",
+    "tests/nephrology/egfr/test_validation.py": "321bdbc21b9aa5b94519d9e026a84085afc41a0b8b896289f2aae23bdf178264",
+    "../calculator-metadata.json": "72f8c4b20fcc17230a84d23a51c5d187ea26a6b17fa76b324a6e20ef75b4a18b"
+  },
+  "evidence_manifest_sha256": "0de9bcace4ec6b77b9de2cfacac446f1e430fc720a2f1e984254a0ab666f7f1a",
+  "pending_criteria": [
+    "SCORE2-OP publication inconsistency (implementation uses Table 1)",
+    "Android device",
+    "Clinical review"
+  ],
+  "discrepancy_rule": "Use Table 1 as directed by Table 2. Retain Table 3 examples for comparison. Check Mediately at one decimal and CardioTeca/MDCalc against their formulas. Clinical review remains pending.",
+  "units_and_precision": "Compare percentages at published precision. Classify unrounded values.",
+  "groups": [
+    "android",
+    "calculation",
+    "classification",
+    "clinical",
+    "coefficients",
+    "integrity",
+    "op_external",
+    "validation"
+  ],
+  "calculator": "score2",
+  "specialty": "cardiology"
+}
