@@ -23,7 +23,7 @@ export default function Score2RiskScale({ category }) {
             {key === category.level && <span aria-hidden="true" className="absolute -top-3 left-1/2 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-white" />}
             <div className={'mb-2 h-2 rounded-full ' + bands[key][1]} />
             <p className="font-semibold">{bands[key][0]}</p>
-            <p className="mt-1 text-[11px] text-slate-200">{range(index)} %</p>
+            <p className="mt-1 text-xs text-slate-200">{range(index)} %</p>
           </li>
         ))}
       </ul>

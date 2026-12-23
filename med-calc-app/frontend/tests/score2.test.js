@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { calculateScore2 } from '../src/api/score2.js'
 import { examples } from './score2Examples.js'
+import { score2ReviewWarning } from '../src/calculators/cardiology/score2/score2Review.js'
 import { countryCodes, empty, selectModel, toPayload, explainFailure } from '../src/calculators/cardiology/score2/score2Config.js'
 
 test('Los códigos de los países corresponden al catálogo del motor', () => {
@@ -56,4 +57,21 @@ test('La web rechaza un cálculo informativo sin motivos ni advertencia', async 
   result.warnings.push('Solo informativo')
   result.clinical_assessment.reasons.push({ code: 'ascvd' })
   assert.deepEqual(await calculateScore2({}), result)
+})
+
+test('Los avisos de revisión comparan con la unidad escrita e incluyen los límites', () => {
+  for (const [field, unit, lower, upper] of [
+    ['pressure', 'mmHg', '100', '200'], ['total', 'mg/dL', '58', '387'],
+    ['total', 'mmol/L', '1,5', '10'], ['hdl', 'mg/dL', '19', '175'],
+    ['hdl', 'mmol/L', '0,5', '4,5'], ['hba1c', '%', '2', '21'],
+    ['hba1c', 'mmol/mol', '1', '200'], ['filtration', 'mL/min/1,73 m²', '15', '200'],
+  ]) {
+    for (const value of ['', '0', 'abc', lower, upper]) {
+      assert.equal(score2ReviewWarning(field, value, unit), undefined)
+    }
+    const below = String(Number(lower.replace(',', '.')) - 0.01)
+    const above = String(Number(upper.replace(',', '.')) + 0.01)
+    assert.match(score2ReviewWarning(field, below, unit), /Comprueba el dato y la unidad/)
+    assert.equal(score2ReviewWarning(field, above, unit), score2ReviewWarning(field, below, unit))
+  }
 })

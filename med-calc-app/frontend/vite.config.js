@@ -16,7 +16,8 @@ function sourceFiles(directory) {
   })
 }
 const files = ['calculator-metadata.json', 'frontend/package.json', 'frontend/pnpm-lock.yaml',
-  'frontend/vite.config.js', 'frontend/index.html', ...sourceFiles('frontend/src')].sort()
+  'frontend/vite.config.js', 'frontend/index.html',
+  'backend/calculators/cardiology/score2/review_intervals.json', ...sourceFiles('frontend/src')].sort()
 const digest = createHash('sha256')
 for (const name of files) {
   digest.update(`${name}\0`)

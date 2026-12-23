@@ -6,7 +6,7 @@ const symbolLabels = { age: 'edad', Scr: 'Scr', Scys: 'Scys', kappa: 'κ', alpha
 const coefficientFormat = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 6 })
 const unitLabel = (unit) => unit.replace('1.73', '1,73')
 
-function Formula({ expression }) {
+export function Formula({ expression }) {
   const [representation, setRepresentation] = useState({})
   useEffect(() => {
     let cancelled = false
@@ -25,7 +25,7 @@ function Formula({ expression }) {
 
   if (representation.error) return <p role="status">No se ha podido representar la fórmula. Puedes consultar la ficha técnica y las referencias.</p>
   if (!representation.html) return <p role="status">Cargando ecuación…</p>
-  // KaTeX genera este HTML desde la expresión de la API, con comandos externos deshabilitados.
+  // KaTeX genera este HTML con comandos externos deshabilitados.
   return <div className="rounded-xl bg-white px-3 py-4 leading-loose text-navy [&_.katex]:text-base"
     dangerouslySetInnerHTML={{ __html: representation.html }} />
 }

@@ -108,11 +108,33 @@ class CalculationTests(ApiTestCase):
                 self.assertEqual(web.status_code, 422)
                 self.assertNotIn('risk_percent', web.json())
 
+    async def test_review_warnings_do_not_block_calculation(self):
+        for case, expected in [
+            (BASE, []),
+            (dict(BASE, sbp_mmhg=100, total_cholesterol=387, hdl_cholesterol=19), []),
+            (dict(BASE, sbp_mmhg=201, total_cholesterol=388, hdl_cholesterol=18),
+             [('sbp_mmhg', 'mmHg', 100, 200), ('total_cholesterol', 'mg/dL', 58, 387),
+              ('hdl_cholesterol', 'mg/dL', 19, 175)]),
+            (dict(DM, cholesterol_unit='mmol/L', total_cholesterol=5.5, hdl_cholesterol=0.4,
+                  egfr=14, hba1c=0.9),
+             [('hdl_cholesterol', 'mmol/L', 0.5, 4.5), ('hba1c', 'mmol/mol', 1, 200),
+              ('egfr', 'mL/min/1,73 m²', 15, 200)]),
+            (dict(DM, hba1c_unit='%', hba1c=21.1), [('hba1c', '%', 2, 21)]),
+        ]:
+            with self.subTest(case=case):
+                web = await self.client.post('/api/score2', json=case)
+                self.assertEqual(web.status_code, 200)
+                result = web.json()
+                self.assertEqual(result['input_warnings'],
+                                 [dict(field=f, unit=u, lower=lo, upper=hi) for f, u, lo, hi in expected])
+                self.assertEqual(result['trace']['inputs'], case)
+
     async def test_android_staged_calculation(self):
         cases = [case for _,case,_,_ in references()] + list(older_cases())
         cases.extend(dict(BASE, age=75, sex=sex, smoker=True, cholesterol_unit='mmol/L',
                           total_cholesterol=5.5, hdl_cholesterol=1.3) for sex in 'MF')
         cases.extend([{}, dict(BASE, ascvd=True), dict(DM, egfr_source='unknown')])
+        cases.extend([dict(BASE, sbp_mmhg=201), dict(DM, hba1c_unit='%', hba1c=21.1, egfr=14)])
         code = """
 import sys, json
 sys.path.insert(0, sys.argv[1])

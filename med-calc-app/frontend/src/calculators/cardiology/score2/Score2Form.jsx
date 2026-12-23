@@ -3,6 +3,7 @@ import Icon from '../../../components/common/Icon.jsx'
 import InputField, { inputClasses } from '../../../components/common/InputField.jsx'
 import OptionSelector from '../../../components/common/OptionSelector.jsx'
 import SelectField from '../../../components/common/SelectField.jsx'
+import { score2ReviewWarning } from './score2Review.js'
 import { countries, flags, regionByCountry, relevantFlags, sourceCodes } from './score2Config.js'
 
 export default function Score2Form({ values, model, update, onSubmit, clear, pending, errors }) {
@@ -53,14 +54,16 @@ export default function Score2Form({ values, model, update, onSubmit, clear, pen
     clear()
   }
 
-  function number(name, label, unit, integer = false) {
+  function number(name, label, unit, example, integer = false) {
+    const warning = score2ReviewWarning(name, values[name], unit)
+    const message = errors[name] ? name + '-error' : warning && name + '-warning'
     return (
-      <InputField name={name} label={label} unit={unit} error={errors[name]}>
-        <input id={name} required type="text" pattern={integer ? '[0-9]+' : '[0-9]+([.,][0-9]+)?'}
+      <InputField name={name} label={label} unit={unit} error={errors[name]} warning={warning}>
+        <input id={name} required type="text" placeholder={`Ej. ${example}`} pattern={integer ? '[0-9]+' : '[0-9]+([.,][0-9]+)?'}
           title={integer ? 'Introduce un número entero' : 'Introduce un número positivo'}
           inputMode={integer ? 'numeric' : 'decimal'}
           aria-invalid={Boolean(errors[name])}
-          aria-describedby={name + '-unit' + (errors[name] ? ' ' + name + '-error' : '')} value={values[name]} className={inputClasses + (name === 'filtration' ? ' pr-36' : ' pr-24')}
+          aria-describedby={[name + '-unit', message].filter(Boolean).join(' ')} value={values[name]} className={inputClasses + (name === 'filtration' ? ' pr-36' : ' pr-24')}
           onChange={event => change(name, event.target.value)} />
       </InputField>
     )
@@ -87,9 +90,14 @@ export default function Score2Form({ values, model, update, onSubmit, clear, pen
         <p>El país determina la región de riesgo. El resto de los valores no cambia el modelo.</p>
       </div>
       {values.age && values.diabetes && !model && <p role="status" className="mt-2 text-sm text-amber-900">{modelHint}</p>}
-      <p className="mt-2 text-xs text-slate-600">Prevención primaria · No aplicar en diabetes tipo 1.</p>
+      <aside aria-labelledby="score2-use-title" className="mt-3 rounded-xl border border-line bg-mist p-3.5 text-sm text-slate-600">
+        <p id="score2-use-title" className="flex items-center gap-2 font-bold text-navy">
+          <Icon name="info" className="size-4 shrink-0 text-teal" /> Uso y limitaciones
+        </p>
+        <p className="mt-1 leading-relaxed">Para prevención primaria. La diabetes tipo 1 queda fuera de estos modelos. Los antecedentes y el tratamiento pueden limitar el uso clínico del resultado.</p>
+      </aside>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {number('age', 'Edad', 'años', true)}
+        {number('age', 'Edad', 'años', '55', true)}
         {choices('sex', 'Sexo', ['Hombre', 'Mujer'])}
         <div className="min-w-0">
           <SelectField name="country" label="País" options={countries}
@@ -98,30 +106,36 @@ export default function Score2Form({ values, model, update, onSubmit, clear, pen
             {region && <>Riesgo regional · <strong className="text-teal">{region}</strong></>}
           </p>
         </div>
-        {number('pressure', 'Presión arterial sistólica', 'mmHg')}
+        {number('pressure', 'Presión arterial sistólica', 'mmHg', '140')}
         {choices('smoking', 'Tabaquismo activo')}
         {choices('diabetes', 'Diabetes tipo 2')}
       </div>
+      <p role="status" className="text-sm text-slate-600">
+        {model && <span className="mt-3 block">Modelo seleccionado · <strong className="text-teal">{model}</strong></span>}
+      </p>
       <div className="mt-6 flex items-center justify-between border-t border-line pt-5">
         <h3 className="font-bold text-navy">Perfil lipídico</h3>
-        <select aria-label="Unidad del colesterol" className="min-h-10 rounded-lg border border-line px-2 text-sm text-teal"
+        <select aria-label="Unidad del colesterol" aria-describedby="lipid-unit-note" className="min-h-11 rounded-lg border border-line px-2 text-sm text-teal"
           value={values.unit} onChange={event => change('unit', event.target.value)}>
           <option>mg/dL</option><option>mmol/L</option>
         </select>
       </div>
+      <p id="lipid-unit-note" className="mt-2 text-xs leading-relaxed text-slate-600">
+        Al cambiar la unidad, se vacían los dos campos de colesterol.
+      </p>
       <div className="mt-3 grid gap-4 sm:grid-cols-2">
-        {number('total', 'Colesterol total', values.unit)}
-        {number('hdl', 'Colesterol HDL', values.unit)}
+        {number('total', 'Colesterol total', values.unit, values.unit === 'mg/dL' ? '220' : '5,7')}
+        {number('hdl', 'Colesterol HDL', values.unit, values.unit === 'mg/dL' ? '50' : '1,3')}
       </div>
       {model === 'SCORE2-Diabetes' && (
         <div className="mt-5 grid gap-4 border-t border-line pt-5 sm:grid-cols-2">
-          {number('diagnosis', 'Edad al diagnóstico', 'años', true)}
+          {number('diagnosis', 'Edad al diagnóstico', 'años', '48', true)}
           <SelectField name="hbaUnit" label="Unidad de HbA1c" options={['mmol/mol', '%']}
             value={values.hbaUnit} onChange={value => change('hbaUnit', value)} />
-          {number('hba1c', 'HbA1c', values.hbaUnit)}
+          {number('hba1c', 'HbA1c', values.hbaUnit, values.hbaUnit === '%' ? '7,0' : '53')}
           <SelectField name="source" label="Ecuación de la TFGe" options={Object.keys(sourceCodes)}
             value={values.source} onChange={value => change('source', value)} />
-          <div className="sm:col-span-2">{number('filtration', 'Filtrado glomerular estimado', 'mL/min/1,73 m²')}</div>
+          <div className="sm:col-span-2">{number('filtration', 'Filtrado glomerular estimado', 'mL/min/1,73 m²', '75')}</div>
         </div>
       )}
       <div className="mt-5 rounded-xl border border-line bg-mist p-3.5">

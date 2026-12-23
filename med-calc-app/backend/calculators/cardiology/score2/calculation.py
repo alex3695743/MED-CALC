@@ -8,6 +8,7 @@ from core.validation import INVALID_REQUEST, validation_response
 from .catalog import METADATA
 from .classification import classify, clinical_assessment
 from .equations import estimate
+from .input_warnings import input_warnings
 from .validation import prepare, predictors
 
 
@@ -47,7 +48,7 @@ def calculate_score2(data, application):
         'model': model, 'region': region, 'horizon_years': METADATA['horizon_years'],
         'risk_percent': risk, 'display_percent': float(display), 'categories': categories,
         'clinical_assessment': assessment, 'applicability': applicability,
-        'warnings': warnings, 'clinical_signoff': METADATA['clinical_signoff'],
+        'warnings': warnings, 'input_warnings': input_warnings(data), 'clinical_signoff': METADATA['clinical_signoff'],
         'trace': {
             'schema_version': '1.1.0', 'calculator_id': METADATA['calculator_id'],
             'version': METADATA['version'], 'application': application,

@@ -1,7 +1,9 @@
 import { regionByCountry } from './score2Config.js'
 import Icon from '../../../components/common/Icon.jsx'
 import Score2RiskScale from './Score2RiskScale.jsx'
-import Score2Equation from './Score2Equation.jsx'
+import { reviewLabels, reviewMessage } from './score2Review.js'
+import Score2Classifications from './Score2Classifications.jsx'
+import Score2Equation, { Score2Breakdown } from './Score2Equation.jsx'
 
 const regions = { low: 'Bajo', moderate: 'Moderado', high: 'Alto', very_high: 'Muy alto' }
 
@@ -84,7 +86,21 @@ export default function Score2Results({ result, panel, model, country, pending, 
               <p className="mt-4 text-xs text-slate-200">La clasificación utiliza el riesgo sin redondear.</p>
             </>
           )}
-          <Score2Equation trace={result.trace} />
+          {Boolean(result.input_warnings?.length) && (
+            <div className="mt-4 rounded-xl border border-amber-200/50 bg-amber-50 p-4 text-sm text-amber-950">
+              <h3 className="flex items-center gap-2 font-bold">
+                <Icon name="info" className="size-4 shrink-0" /> Datos para revisar
+              </h3>
+              <ul className="mt-2 list-disc space-y-1 pl-4">
+                {result.input_warnings.map(warning => (
+                  <li key={warning.field}><strong>{reviewLabels[warning.field]}.</strong> {reviewMessage(warning)}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <Score2Classifications categories={result.categories} informational={informational} />
+          <Score2Equation model={result.model} />
+          <Score2Breakdown trace={result.trace} />
           {result.warnings.slice(informational ? 1 : 0).map(message => (
             <p key={message} className="mt-4 flex gap-2 text-sm leading-relaxed text-slate-200">
               <Icon name="info" className="mt-0.5 size-4 shrink-0" />{message}

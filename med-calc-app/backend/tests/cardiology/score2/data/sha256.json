@@ -3,7 +3,7 @@
   "calculators/cardiology/score2/coefficients.py": "1494a10c1ccf40ae25edee7980b3bd6caba1928bbf195e33abf7d4741821ee3c",
   "tests/cardiology/score2/data/sources.json": "6b8993c35992243658c17553b75677b60478c4733934407b6904fdb54f7896cf",
   "tests/cardiology/score2/fixtures.py": "f101d1b60e789f5cf910d209680d8c5e8caee33d4fa1cfa2010b1404045482c1",
-  "tests/cardiology/score2/test_calculation.py": "73bd8d12209003cd55de5845c50ed9f90e872241d615fa4ad93e480216e96b87",
+  "tests/cardiology/score2/test_calculation.py": "b8f9a5f974643b81f2df0eed372e921e304fa87cabaf8a82f378288309645d63",
   "tests/cardiology/score2/data/op-external.json": "0f943da857fe9df6fdcf09edc9551a2abe5380be462e5f3516bc7c19f663dfff",
   "tests/cardiology/score2/test_op_external.py": "009c55862d3a48b39982dc4e93563ee524a56ea3c6ff8ac5390e01276777e727"
 }
